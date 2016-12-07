@@ -400,8 +400,8 @@ https://github.com/jsonn/src (Git Mirror)
 
 More information:
 * https://riscv.org/wp-content/uploads/2016/01/Tues1345-riscvcoreboot.pdf
-* https://www.youtube.com/watch?v=-KnwZzbvp1c (coreboot on RISC-V, Ron Minnich, coreboot conference 2016)
-* https://www.youtube.com/watch?v=CDNIWuf1jAk (coreboot on RISC-V, Ron Minnich, RISC-V workshop)
+* https://www.youtube.com/watch?v=-KnwZzbvp1c (coreboot on RISC-V, Ron Minnich, RISC-V workshop)
+* https://www.youtube.com/watch?v=CDNIWuf1jAk (coreboot on RISC-V, Ron Minnich, coreboot conference 2016)
 
 ## UEFI ##
 
