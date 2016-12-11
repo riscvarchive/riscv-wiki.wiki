@@ -238,12 +238,12 @@ https://github.com/jsonn/src (Git Mirror)
 
 * Maintainer(s): Hesham Almatary (CSIRO)
 * Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository: https://github.com/heshamelmatary/sel4-riscv
+* Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.9 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team review before getting released.
+* Upstreaming status: In progress.
+* Future work: Benchmarking.
+* RISC-V repository: https://github.com/heshamelmatary/sel4-riscv (not updated since 2015)
 * Upstream repository: https://github.com/seL4/seL4
-* Privileged Spec:
+* Privileged Spec: 1.7
 * User Spec: 2.0
 * ABI:
 * Links: http://heshamelmatary.blogspot.com/2015/07/howto-build-and-run-sel4-on-risc-v.html
@@ -257,7 +257,7 @@ https://github.com/jsonn/src (Git Mirror)
 * Future work:
 * RISC-V repository: https://github.com/heshamelmatary/rtems-riscv
 * Upstream repository: https://git.rtems.org/rtems/
-* Privileged Spec:
+* Privileged Spec: 1.7
 * User Spec: 2.0
 * ABI:
 * Links: http://heshamelmatary.blogspot.com/2015/12/rtems-port-for-risc-v-withwithout-sel4.html
