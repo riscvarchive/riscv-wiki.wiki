@@ -236,7 +236,7 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## seL4 ##
 
-* Maintainer(s): Hesham Almatary (CSIRO)
+* Maintainer(s): Hesham Almatary
 * Version:
 * Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.9 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team review before getting released.
 * Upstreaming status: In progress.
@@ -250,7 +250,7 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## RTEMS ##
 
-* Maintainer(s): Hesham Almatary (CSIRO)
+* Maintainer(s): Hesham Almatary
 * Version:
 * Status:
 * Upstreaming status:
