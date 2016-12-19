@@ -130,6 +130,15 @@ Is part of binutils, see above.
 * User Spec: 2.0
 * ABI:
 
+## RISCVEMU ##
+
+* Maintainer(s): Fabrice Bellard
+* Version:
+* Website: http://bellard.org/riscvemu/
+* Privileged Spec: 1.9.1
+* User Spec: 2.1
+* ABI:
+
 # Operating Systems, Distributions, Userlands #
 
 ## Linux Kernel ##
