@@ -299,6 +299,20 @@ https://github.com/jsonn/src (Git Mirror)
 * ABI:
 * Links: https://riscv.org/wp-content/uploads/2016/07/Wed930_riscv_apachemynewt_v1.2.pdf
 
+## Zephyr ##
+
+* Maintainer(s): Jean-Paul Etienne
+* Version: 1.6.x
+* Status: support for riscv32-qemu and pulpino
+* Upstreaming status: Upstreamed successfully to Zephyr repository, available in release 1.7
+* Future work: port for E310
+* RISC-V repository: https://github.com/fractalclone/zephyr-riscv
+* Upstream repository: https://gerrit.zephyrproject.org
+* Privileged Spec: 1.9.1
+* User Spec: 2.1
+* ABI:
+* Links:
+
 # Languages, Libraries, Runtimes #
 
 ## Glibc ##
