@@ -110,7 +110,7 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Future work: Upstreaming system mode (after privileged spec stabilizes, per upstream request)
 * RISC-V repository: https://github.com/riscv/riscv-qemu
 * Upstream repository: http://git.qemu.org/qemu.git
-* Privileged Spec: 1.9
+* Privileged Spec: 1.9.1
 * User Spec: 2.0
 * ABI:
 
