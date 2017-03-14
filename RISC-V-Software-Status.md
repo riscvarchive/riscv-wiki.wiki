@@ -8,9 +8,9 @@ to the list and fix inaccuracies.
 
 ## Binutils ##
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (University of California, Berkeley)
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
 * Version: 2.28
-* Upstreaming status: Upstream
+* Upstreaming status: Upstream, RISC-V support available starting in 2.28
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
 * Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
@@ -51,7 +51,7 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 * Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
 * Version: 7.1 (To be released)
-* Upstreaming status: Upstream
+* Upstreaming status: Upstream, RISC-V support available in forthcoming 7.1 release
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-gcc
 * Upstream repository:
