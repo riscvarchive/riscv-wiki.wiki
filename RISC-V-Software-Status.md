@@ -63,13 +63,17 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 ## LLVM ##
 
-* Maintainer(s): Alex Bradbury (LowRISC), Colin Schmidt (University of California, Berkeley)
+* Maintainer(s): Alex Bradbury (lowRISC)
 * Version: HEAD
-* Upstreaming status: MC changes are upstream, assembler patches submitted
+* Upstreaming status: MC changes are upstream, assembler and initial codegen patches submitted
 * Future work:
+  * Resolve remaining issues with GCC torture suite test cases (mostly calling convention related)
+  * Expand support for different ISA variants, PIC/PIE code models etc
+  * Scheduling model, peephole optimisations, and performance comparison vs GCC-generated code
 * Upstream repository:
-  http://llvm.org/viewvc/llvm-project/llvm/trunk
-  https://github.com/llvm-mirror/llvm (Git mirror)
+  * http://llvm.org/viewvc/llvm-project/llvm/trunk
+  * https://github.com/llvm-mirror/llvm (Git mirror)
+  * https://github.com/lowrisc/riscv-llvm (patch series)
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
