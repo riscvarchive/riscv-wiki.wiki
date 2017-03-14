@@ -9,8 +9,8 @@ to the list and fix inaccuracies.
 ## Binutils ##
 
 * Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (University of California, Berkeley)
-* Version: HEAD
-* Upstreaming status: Upstreamed, will be in next release
+* Version: 2.28
+* Upstreaming status: Upstream
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
 * Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
@@ -18,15 +18,23 @@ to the list and fix inaccuracies.
 * User Spec: 2.0
 * ABI:
 * Links:
-https://groups.google.com/a/groups.riscv.org/forum/#!msg/sw-dev/2BqnHsreb6E/f8pTyYxHIgAJ
-
-https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git;a=commit;h=e23eba971dd409b999dd83d8df0f842680c1c642
+https://groups.google.com/a/groups.riscv.org/forum/#!searchin/sw-dev/binutils/sw-dev/RS_wN0-wpCI/X923RdnDBQAJ
 
 ## Debugging ##
 
 ### Gdb ###
 
-Is part of binutils, see above.
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Version: HEAD
+* Upstreaming status: Patches submitted
+* Future work:
+* RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
+* Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* ABI:
+* Links:
+https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 ### OpenOCD ###
 
@@ -41,9 +49,9 @@ Is part of binutils, see above.
 
 ## GCC ##
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (University of California, Berkeley)
-* Version: 6.1.0
-* Upstreaming status: Pre-submission cleanup
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Version: 7.1 (To be released)
+* Upstreaming status: Upstream
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-gcc
 * Upstream repository:
@@ -109,16 +117,17 @@ Is part of binutils, see above.
 ## gem5 ##
 
 * Maintainer(s): Alec Roelke (University of Virginia)
-* Version:
-* Upstreaming status: Patches submitted
-* Future work:
+* Version: HEAD
+* Upstreaming status: Upstream support for SE mode
+* Future work: Linux toolchain, FS mode
 * RISC-V repository:
 * Upstream repository: http://repo.gem5.org/gem5
   https://github.com/uart/gem5-mirror (Git mirror)
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
-* Links: http://reviews.gem5.org/users/aroelke/
+* Links:
+https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
 ## Angel ##
 
@@ -144,7 +153,7 @@ Is part of binutils, see above.
 ## Linux Kernel ##
 
 * Maintainer(s): Andrew Waterman (SiFive), Albert Ou (SiFive)
-* Version: 4.6.2
+* Version: 4.11
 * Upstreaming status: Not submitted yet
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-linux
@@ -188,12 +197,12 @@ https://content.riscv.org/wp-content/uploads/2016/07/Wed1115_Working_Towards_a_D
 
 * Maintainer(s): Martin Maas (University of California, Berkeley)
 * Version:
-* Status:
+* Status: Support for many packages, supports riscvemu and spike
 * Upstreaming status: Out of tree
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-poky
 * Upstream repository: http://git.yoctoproject.org/cgit/cgit.cgi/poky/tree/
-* Privileged Spec:
+* Privileged Spec: 1.9.1
 * User Spec: 2.0
 * ABI:
 
@@ -302,8 +311,8 @@ https://github.com/jsonn/src (Git Mirror)
 ## Zephyr ##
 
 * Maintainer(s): Jean-Paul Etienne
-* Version: 1.6.x
-* Status: support for riscv32-qemu and pulpino
+* Version: 1.7.0
+* Status: Support for riscv32-qemu and pulpino
 * Upstreaming status: Upstreamed successfully to Zephyr repository, available in release 1.7
 * Future work: port for E310
 * RISC-V repository: https://github.com/fractalclone/zephyr-riscv
