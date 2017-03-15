@@ -110,7 +110,7 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 * Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov
 * Version: 2.7.50
-* Upstreaming status: Patches submitted (linux-user mode)
+* Upstreaming status: Patches submitted (linux-user mode). Patches will need to be revised based on reviewer feedback.
 * Future work: Upstreaming system mode (after privileged spec stabilizes, per upstream request)
 * RISC-V repository: https://github.com/riscv/riscv-qemu
 * Upstream repository: http://git.qemu.org/qemu.git
@@ -200,7 +200,7 @@ https://content.riscv.org/wp-content/uploads/2016/07/Wed1115_Working_Towards_a_D
 ## Poky ##
 
 * Maintainer(s): Martin Maas (University of California, Berkeley)
-* Version:
+* Version: master branch as of Oct 13, 2016.
 * Status: Support for many packages, supports riscvemu and spike
 * Upstreaming status: Out of tree
 * Future work:
