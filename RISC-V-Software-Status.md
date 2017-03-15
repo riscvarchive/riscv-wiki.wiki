@@ -111,7 +111,7 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov
 * Version: 2.7.50
 * Upstreaming status: Patches submitted (linux-user mode). Patches will need to be revised based on reviewer feedback.
-* Future work: Upstreaming system mode (after privileged spec stabilizes, per upstream request)
+* Future work: PLIC support. Upstreaming system mode (after privileged spec stabilizes, per upstream request)
 * RISC-V repository: https://github.com/riscv/riscv-qemu
 * Upstream repository: http://git.qemu.org/qemu.git
 * Privileged Spec: 1.9.1
@@ -343,13 +343,13 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## Newlib
 
-* Maintainer(s):
-* Version:
+* Maintainer(s): Kito Cheng
+* Version: 2.25
 * Status:
 * Upstreaming status:
-* Future work:
+* Future work: Prepare patches for review.
 * RISC-V repository: https://github.com/riscv/riscv-newlib
-* Upstream repository:
+* Upstream repository: git://sourceware.org/git/newlib-cygwin.git
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
