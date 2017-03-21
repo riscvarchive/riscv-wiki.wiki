@@ -1,7 +1,6 @@
 # RISC-V Software Ecosystem Overview
 
-This document captures the status of the RISC-V Software Ecosystem. It
-will be eventually be moved to the forthcoming RISC-V wiki. Please add
+This document captures the status of the RISC-V Software Ecosystem. Please add
 to the list and fix inaccuracies.
 
 # Toolchain #
