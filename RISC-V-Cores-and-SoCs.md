@@ -40,7 +40,7 @@ Please add to the list and fix inaccuracies.
 * Blocks: 
 * Links:
 
-# To be added
+# TODO: Flesh out these entries
 
 * Sodor: https://github.com/ucb-bar/riscv-sodor
 * BOOM: https://github.com/ucb-bar/riscv-boom
