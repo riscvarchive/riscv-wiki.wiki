@@ -39,3 +39,13 @@ Please add to the list and fix inaccuracies.
 * Interconnects:
 * Blocks: 
 * Links:
+
+# To be added
+
+* Sodor: https://github.com/ucb-bar/riscv-sodor
+* BOOM: https://github.com/ucb-bar/riscv-boom
+* Shakti: https://bitbucket.org/casl/shakti_public
+* YARVI: https://github.com/tommythorn/yarvi
+* Pulpino: https://github.com/pulp-platform/pulpino
+* PicoRV32: https://github.com/cliffordwolf/picorv32
+* ORCA: https://github.com/VectorBlox/orca
