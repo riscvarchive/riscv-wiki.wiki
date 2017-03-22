@@ -8,9 +8,10 @@ Please add to the list and fix inaccuracies.
 
 ## Rocket
 
-* Maintainer(s): UCB Bar, SiFive
+* Maintainer(s): UCB BAR, SiFive
+* License: BSD
 * Version:
-* Source code: https://github.com/ucb-bar/rocket
+* Repository URL: https://github.com/ucb-bar/rocket
 * Privileged Spec: 1.9.1
 * User Spec: 2.0
 * Links:
@@ -19,9 +20,10 @@ Please add to the list and fix inaccuracies.
 
 ## Rocket Chip
 
-* Maintainer(s): UCB Bar, SiFive
+* Maintainer(s): UCB BAR, SiFive
+* License: BSD
 * Version:
-* Source code: https://github.com/ucb-bar/rocket-chip
+* Repository URL: https://github.com/ucb-bar/rocket-chip
 * Core: Rocket version XXX
 * Interconnects:
 * Blocks: 
@@ -30,8 +32,9 @@ Please add to the list and fix inaccuracies.
 ## LowRISC
 
 * Maintainer(s): LowRISC CIC
+* License: BSD
 * Version:
-* Source code: https://github.com/lowRISC/lowrisc-chip
+* Repository URL: https://github.com/lowRISC/lowrisc-chip
 * Core: Rocket version XXX
 * Interconnects:
 * Blocks: 
