@@ -40,6 +40,8 @@ Please add to the list and fix inaccuracies.
 * Blocks: 
 * Links:
 
+# Emulators and Simulators
+
 # TODO: Flesh out these entries
 
 * Sodor: https://github.com/ucb-bar/riscv-sodor
@@ -49,3 +51,8 @@ Please add to the list and fix inaccuracies.
 * Pulpino: https://github.com/pulp-platform/pulpino
 * PicoRV32: https://github.com/cliffordwolf/picorv32
 * ORCA: https://github.com/VectorBlox/orca
+* Spike
+* QEMU
+* RISCVEMU
+* Gem5
+* emul8
