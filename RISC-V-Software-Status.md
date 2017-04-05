@@ -37,14 +37,16 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 ### OpenOCD ###
 
-* Maintainer(s): Tim Newsome (SiFive)
+* Maintainer(s): Tim Newsome, Megan Wachs, Palmer Dabbelt (SiFive)
 * Version: 0.10.0-dev
 * Upstreaming status: Not started
-* Future work: Waiting for spec to stabilize
+* Future work: 
+  Waiting for spec to stabilize 
+  rebasing on latest OpenOCD 0.10.0
 * RISC-V repository: https://github.com/sifive/openocd
 * Upstream repository: https://sourceforge.net/p/openocd/code/ci/master/tree/
 * Debug Spec: https://dev.sifive.com/documentation/risc-v-external-debug-support/
-* Supported Debug Spec version: 0.11
+* Supported Debug Spec version: 0.11, 0.13 in progress (both will be supported)
 
 ## GCC ##
 
