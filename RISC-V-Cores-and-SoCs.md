@@ -16,6 +16,30 @@ Please add to the list and fix inaccuracies.
 * User Spec: 2.0
 * Links:
 
+##ORCA
+
+* Maitainer(s): VectorBlox
+* Lincese: 3-claude BSD license
+* Repository URL: https://github.com/vectorblox/orca
+* User Spec: RV32IM
+
+##PULPino
+
+* Maintainners: ETH Zurich and and Università di Bologna
+* License: SOLDERPAD HARDWARE LICENSE version 0.51 (similar to Apache 2.0)
+* Version:
+* Repository URL: https://github.com/pulp-platform/pulpino
+* Links: http://www.pulp-platform.org
+
+##OPenV
+
+* Maintainers: OnChipUIS
+* Lincese: MIT
+* Version:
+* Repository URL: https://github.com/onchipuis/mriscv
+* Links: https://github.com/onchipuis
+* User Spec: RV32I(?)
+
 # SoCs
 
 ## Rocket Chip
@@ -51,6 +75,8 @@ Please add to the list and fix inaccuracies.
 * Pulpino: https://github.com/pulp-platform/pulpino
 * PicoRV32: https://github.com/cliffordwolf/picorv32
 * ORCA: https://github.com/VectorBlox/orca
+* GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
+* Open-V: http://onchipuis.io/index.html and 
 * Spike
 * QEMU
 * RISCVEMU
