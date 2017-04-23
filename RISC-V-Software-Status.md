@@ -184,18 +184,20 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 ## Debian ##
 
 * Maintainer(s): Manuel A. Fernandez Montecelo
-* Version:
-* Status:
+* Version: unstable
+* Status: The toolchain is in flux, ABI not always up-to-date
 * Upstreaming status: Out of tree
-* Future work:
-* RISC-V repository:
-* Upstream repository:
-* Privileged Spec:
+* Future work: -
+* RISC-V repository: -
+* Upstream repository: -
+* Privileged Spec: Only important for the kernel, the userland is not affected
 * User Spec: 2.0
 * ABI:
-* Links: https://wiki.debian.org/RISC-V
-
-https://content.riscv.org/wp-content/uploads/2016/07/Wed1115_Working_Towards_a_Debian_RISC-V_Port.pdf
+* Links:
+** https://wiki.debian.org/RISC-V
+** http://riscv.mit.edu/
+** https://content.riscv.org/wp-content/uploads/2016/07/Wed1115_Working_Towards_a_Debian_RISC-V_Port.pdf
+** https://people.debian.org/~mafm/posts/2017/20170422_debian-gnulinux-port-for-risc-v-64-bit-riscv64/
 
 
 ## Poky ##
