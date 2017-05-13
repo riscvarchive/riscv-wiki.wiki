@@ -11,6 +11,7 @@ to the list and fix inaccuracies.
 * [Kernels](#kernels)
 * [Operating systems](#operating-systems)
 * [Compilers and runtimes for other languages](#compilers-and-runtimes-for-other-languages)
+* [Forth kernels](#forth-kernels)
 
 # Simulators
 
@@ -26,7 +27,7 @@ to the list and fix inaccuracies.
 
 ## QEMU
 
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov
+* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear
 * Version: 2.7.50
 * Upstreaming status: Patches submitted (linux-user mode). Patches will need to be revised based on reviewer feedback.
 * Future work: PLIC support. Upstreaming system mode (after privileged spec stabilizes, per upstream request)
@@ -70,6 +71,15 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 * User Spec: 2.1
 * ABI:
 
+## jor1k
+
+* Maintainer(s): Sebastian Macke
+* Status:
+* Website: http://s-macke.github.io/jor1k/demos/riscv.html
+* Repository: https://github.com/s-macke/jor1k/
+* Privileged Spec: 1.10.0
+* User Spec: 2.0
+
 # Object toolchain
 
 ## Binutils
@@ -103,6 +113,11 @@ https://groups.google.com/a/groups.riscv.org/forum/#!searchin/sw-dev/binutils/sw
 * User Spec: 2.0
 * ABI:
 * Links: http://llvm.org/viewvc/llvm-project/llvm/trunk/lib/Target/RISCV/
+
+## Cretonne
+
+* Version: HEAD
+* Repository: https://github.com/stoklund/cretonne
 
 # Debugging
 
@@ -339,14 +354,14 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 * Maintainer(s): Richard WM Jones, Stefan O’Rear, David Abdurachmanov
 * Version: 25
-* Status: All packages from Fedora, but concentrating on @Core group (except dracut and plymouth)
-* Upstreaming status: Upstreamed
-* Future work:
+* Status: Packages from @Core group (except dracut and plymouth) built against an old ABI; on hold until the bootstrap can be repeated and automated
+* Upstreaming status: Some changes upstreamed
+* Future work: Redo bootstrap with gcc-7, upstream all patches
 * RISC-V repository:
 * Upstream repository:
 * Privileged Spec: (depends on kernel used)
 * User Spec: 2.0
-* ABI:
+* ABI: ~ September 2016 (not gcc-7)
 * Links: http://fedoraproject.org/wiki/Architectures/RISC-V
 
 ## Debian ##
@@ -430,16 +445,16 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## Go
 
-* Maintainer(s): Benjamin Barenblat and Michael Pratt (Google)
+* Maintainer(s): Benjamin Barenblat and Michael Pratt (Google), Stef O'Rear
 * Version: HEAD
-* Status: incomplete (runtime does not work yet)
-* Upstreaming status: once runtime works, likely in 2017
-* Future work:
-* RISC-V repository: https://github.com/riscv/riscv-go
+* Status: bootstrapped and passes tests, still missing cgo-related functionality
+* Upstreaming status: likely in 2017
+* Future work: cgo and toolchain integration
+* RISC-V repository: https://github.com/riscv/riscv-go, https://github.com/sorear/riscv-go
 * Upstream repository: https://github.com/golang/go
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
+* Privileged Spec: N/A
+* User Spec: 2.2
+* ABI: N/A due to no C integration
 
 ## Ocaml
 
@@ -461,7 +476,7 @@ https://github.com/jsonn/src (Git Mirror)
 * Status:
 * Upstreaming status:
 * Future work:
-* RISC-V repository:
+* RISC-V repository: Not yet public
 * Upstream repository: https://github.com/JikesRVM/JikesRVM
 * Privileged Spec:
 * User Spec: 2.0
@@ -474,8 +489,42 @@ https://github.com/jsonn/src (Git Mirror)
 * Status:
 * Upstreaming status:
 * Future work:
-* RISC-V repository:
+* RISC-V repository: Not yet public
 * Upstream repository:
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
+
+## Free Pascal
+
+* Maintainer(s): Laksen
+* RISC-V repository: https://svn.freepascal.org/cgi-bin/viewvc.cgi/branches/laksen/riscv/trunk/
+* Upstream repositry: https://svn.freepascal.org/cgi-bin/viewvc.cgi/trunk/
+
+# Forth kernels
+
+## muForth
+
+* Maintainer(s): David Frech
+* Version:
+* Status:
+* Upstreaming status: N/A
+* Future work:
+* RISC-V repository: N/A
+* Upstream repository: https://github.com/nimblemachines/muforth
+* Privileged Spec:
+* User Spec:
+* ABI: N/A
+
+## lbForth
+
+* Maintainer(s): Lars Brinkhoff
+* Version:
+* Status:
+* Upstreaming status: N/A
+* Future work:
+* RISC-V repository: N/A
+* Upstream repository: https://github.com/larsbrinkhoff/lbForth
+* Privileged Spec:
+* User Spec: 2.0
+* ABI: N/A
