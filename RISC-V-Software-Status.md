@@ -3,9 +3,76 @@
 This document captures the status of the RISC-V Software Ecosystem. Please add
 to the list and fix inaccuracies.
 
-# Toolchain #
+* [Simulators](#simulators)
+* [Object toolchain](#object-toolchain)
+* [Debugging](#debugging)
+* [C compilers and libraries](#c-compilers-and-libraries)
+* [Boot loaders and monitors](#boot-loaders-and-monitors)
+* [Kernels](#kernels)
+* [Operating systems](#operating-systems)
+* [Compilers and runtimes for other languages](#compilers-and-runtimes-for-other-languages)
 
-## Binutils ##
+# Simulators
+
+## Spike
+
+* Maintainer(s): Andrew Waterman (SiFive), Yunsup Lee (SiFive)
+* Version: HEAD
+* Future work:
+* Upstream repository: https://github.com/riscv/riscv-isa-sim
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* ABI:
+
+## QEMU
+
+* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov
+* Version: 2.7.50
+* Upstreaming status: Patches submitted (linux-user mode). Patches will need to be revised based on reviewer feedback.
+* Future work: PLIC support. Upstreaming system mode (after privileged spec stabilizes, per upstream request)
+* RISC-V repository: https://github.com/riscv/riscv-qemu
+* Upstream repository: http://git.qemu.org/qemu.git
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* ABI:
+
+## gem5
+
+* Maintainer(s): Alec Roelke (University of Virginia)
+* Version: HEAD
+* Upstreaming status: Upstream support for SE mode
+* Future work: Linux toolchain, FS mode
+* RISC-V repository:
+* Upstream repository: http://repo.gem5.org/gem5
+  https://github.com/uart/gem5-mirror (Git mirror)
+* Privileged Spec:
+* User Spec: 2.0
+* ABI:
+* Links:
+https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
+
+## Angel
+
+* Maintainer(s): Sagar Karandikar (University of California, Berkeley)
+* Version:
+* Future work:
+* RISC-V repository: https://github.com/riscv/riscv-angel
+* Privileged Spec:
+* User Spec: 2.0
+* ABI:
+
+## RISCVEMU
+
+* Maintainer(s): Fabrice Bellard
+* Version:
+* Website: http://bellard.org/riscvemu/
+* Privileged Spec: 1.9.1
+* User Spec: 2.1
+* ABI:
+
+# Object toolchain
+
+## Binutils
 
 * Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
 * Version: 2.28
@@ -19,51 +86,7 @@ to the list and fix inaccuracies.
 * Links:
 https://groups.google.com/a/groups.riscv.org/forum/#!searchin/sw-dev/binutils/sw-dev/RS_wN0-wpCI/X923RdnDBQAJ
 
-## Debugging ##
-
-### Gdb ###
-
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
-* Version: HEAD
-* Upstreaming status: Patches submitted
-* Future work:
-* RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
-* Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
-* Privileged Spec: 1.9.1
-* User Spec: 2.0
-* ABI:
-* Links:
-https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
-
-### OpenOCD ###
-
-* Maintainer(s): Tim Newsome, Megan Wachs, Palmer Dabbelt (SiFive)
-* Version: 0.10.0-dev
-* Upstreaming status: Not started
-* Future work: 
-  Waiting for spec to stabilize 
-  rebasing on latest OpenOCD 0.10.0
-* RISC-V repository: https://github.com/riscv/riscv-openocd
-* Upstream repository: https://sourceforge.net/p/openocd/code/ci/master/tree/
-* Debug Spec Working Directory: https://github.com/riscv/riscv-debug-spec
-* Debug Spec: https://dev.sifive.com/documentation/risc-v-external-debug-support/
-* Supported Debug Spec version(s): 0.11, 0.13 in progress (both will be supported)
-
-## GCC ##
-
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
-* Version: 7.1
-* Upstreaming status: Upstream as of 7.1 release
-* Future work:
-* RISC-V repository: https://github.com/riscv/riscv-gcc
-* Upstream repository:
-  https://gcc.gnu.org/viewcvs/gcc/trunk/
-  https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git (Git mirror)
-* Privileged Spec: 1.9.1
-* User Spec: 2.0
-* ABI:
-
-## LLVM ##
+## LLVM
 
 * Maintainer(s): Alex Bradbury (lowRISC)
 * Version: HEAD
@@ -81,9 +104,55 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * ABI:
 * Links: http://llvm.org/viewvc/llvm-project/llvm/trunk/lib/Target/RISCV/
 
-## clang ##
+# Debugging
 
-## CompCert ##
+## Gdb
+
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Version: HEAD
+* Upstreaming status: Patches submitted
+* Future work:
+* RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
+* Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* ABI:
+* Links:
+https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
+
+## OpenOCD
+
+* Maintainer(s): Tim Newsome, Megan Wachs, Palmer Dabbelt (SiFive)
+* Version: 0.10.0-dev
+* Upstreaming status: Not started
+* Future work: 
+  Waiting for spec to stabilize 
+  rebasing on latest OpenOCD 0.10.0
+* RISC-V repository: https://github.com/riscv/riscv-openocd
+* Upstream repository: https://sourceforge.net/p/openocd/code/ci/master/tree/
+* Debug Spec Working Directory: https://github.com/riscv/riscv-debug-spec
+* Debug Spec: https://dev.sifive.com/documentation/risc-v-external-debug-support/
+* Supported Debug Spec version(s): 0.11, 0.13 in progress (both will be supported)
+
+# C compilers and libraries
+
+## GCC
+
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Version: 7.1
+* Upstreaming status: Upstream as of 7.1 release
+* Future work:
+* RISC-V repository: https://github.com/riscv/riscv-gcc
+* Upstream repository:
+  https://gcc.gnu.org/viewcvs/gcc/trunk/
+  https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git (Git mirror)
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* ABI:
+
+## clang
+
+## CompCert
 
 * Maintainer(s): Prashanth Mundkur (SRI)
 * Version: 2.6
@@ -95,66 +164,93 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * User Spec: 2.0
 * ABI:
 
+## Glibc ##
 
-# Simulators, Emulators #
-
-## Spike ##
-
-* Maintainer(s): Andrew Waterman (SiFive), Yunsup Lee (SiFive)
-* Version: HEAD
+* Maintainer(s):
+* Version:
+* Status:
+* Upstreaming status:
 * Future work:
-* Upstream repository: https://github.com/riscv/riscv-isa-sim
-* Privileged Spec: 1.9.1
+* RISC-V repository: https://github.com/riscv/riscv-glibc
+* Upstream repository: https://sourceware.org/git/?p=glibc.git
+* Privileged Spec:
 * User Spec: 2.0
 * ABI:
 
-## QEMU ##
+## Newlib
 
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov
-* Version: 2.7.50
-* Upstreaming status: Patches submitted (linux-user mode). Patches will need to be revised based on reviewer feedback.
-* Future work: PLIC support. Upstreaming system mode (after privileged spec stabilizes, per upstream request)
-* RISC-V repository: https://github.com/riscv/riscv-qemu
-* Upstream repository: http://git.qemu.org/qemu.git
-* Privileged Spec: 1.9.1
+* Maintainer(s): Kito Cheng
+* Version: 2.25
+* Status:
+* Upstreaming status:
+* Future work: Prepare patches for review.
+* RISC-V repository: https://github.com/riscv/riscv-newlib
+* Upstream repository: git://sourceware.org/git/newlib-cygwin.git
+* Privileged Spec:
 * User Spec: 2.0
 * ABI:
 
-## gem5 ##
+## Musl ##
 
-* Maintainer(s): Alec Roelke (University of Virginia)
-* Version: HEAD
-* Upstreaming status: Upstream support for SE mode
-* Future work: Linux toolchain, FS mode
+* Maintainer(s):
+* Version:
+* Status:
+* Upstreaming status:
+* Future work:
 * RISC-V repository:
-* Upstream repository: http://repo.gem5.org/gem5
-  https://github.com/uart/gem5-mirror (Git mirror)
+* Upstream repository:
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
-* Links:
-https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
-## Angel ##
+# Boot loaders and monitors
 
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley)
-* Version:
+## coreboot ##
+
+* Maintainer(s): Ron Minnich (Google), Jonathan Neuschäfer
+* Version: master
+* Status: runs on spike, lowRISC/Nexys4DDR. Linux doesn't quite work yet.
+* Upstreaming status: upstream
 * Future work:
-* RISC-V repository: https://github.com/riscv/riscv-angel
+* RISC-V repository:
+* Upstream repository: https://review.coreboot.org/cgit/coreboot.git/
+* Privileged Spec: 1.9
+* User Spec: 2.0
+* ABI:
+
+More information:
+* https://riscv.org/wp-content/uploads/2016/01/Tues1345-riscvcoreboot.pdf
+* https://www.youtube.com/watch?v=-KnwZzbvp1c (coreboot on RISC-V, Ron Minnich, RISC-V workshop)
+* https://www.youtube.com/watch?v=CDNIWuf1jAk (coreboot on RISC-V, Ron Minnich, coreboot conference 2016)
+
+## UEFI ##
+
+* Maintainer(s): Abner Chang, Dong Wei (HP Enterprise)
+* Version:
+* Status:
+* Upstreaming status:
+* Future work:
+* RISC-V repository:
+* Upstream repository:
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
 
-## RISCVEMU ##
+https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
-* Maintainer(s): Fabrice Bellard
+## Proxy Kernel/BBL ##
+
+* Maintainer(s):
 * Version:
-* Website: http://bellard.org/riscvemu/
+* Status:
+* Upstreaming status:
+* Future work:
+* Upstream repository: https://github.com/riscv/riscv-pk
 * Privileged Spec: 1.9.1
-* User Spec: 2.1
+* User Spec: 2.0
 * ABI:
 
-# Operating Systems, Distributions, Userlands #
+# Kernels
 
 ## Linux Kernel ##
 
@@ -167,6 +263,77 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 * Privileged Spec: 1.9.1
 * User Spec: 2.0
 * ABI:
+
+## seL4
+
+* Maintainer(s): Hesham Almatary
+* Version:
+* Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.9 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team review before getting released.
+* Upstreaming status: In progress.
+* Future work: Benchmarking.
+* RISC-V repository: https://github.com/heshamelmatary/sel4-riscv (not updated since 2015)
+* Upstream repository: https://github.com/seL4/seL4
+* Privileged Spec: 1.7
+* User Spec: 2.0
+* ABI:
+* Links: http://heshamelmatary.blogspot.com/2015/07/howto-build-and-run-sel4-on-risc-v.html
+
+## RTEMS
+
+* Maintainer(s): Hesham Almatary
+* Version:
+* Status:
+* Upstreaming status:
+* Future work:
+* RISC-V repository: https://github.com/heshamelmatary/rtems-riscv
+* Upstream repository: https://git.rtems.org/rtems/
+* Privileged Spec: 1.7
+* User Spec: 2.0
+* ABI:
+* Links: http://heshamelmatary.blogspot.com/2015/12/rtems-port-for-risc-v-withwithout-sel4.html
+
+## FreeRTOS
+
+* Maintainer(s):
+* Version:
+* Status:
+* Upstreaming status:
+* Future work:
+* RISC-V repository:
+* Upstream repository:
+* Privileged Spec:
+* User Spec: 2.0
+* ABI:
+
+## Apache Mynewt
+
+* Maintainer(s): James Pace, Runtime
+* Version:
+* Status:
+* Upstreaming status:
+* Future work:
+* RISC-V repository:
+* Upstream repository:
+* Privileged Spec:
+* User Spec: 2.0
+* ABI:
+* Links: https://riscv.org/wp-content/uploads/2016/07/Wed930_riscv_apachemynewt_v1.2.pdf
+
+## Zephyr
+
+* Maintainer(s): Jean-Paul Etienne
+* Version: 1.7.0
+* Status: Support for riscv32-qemu and pulpino
+* Upstreaming status: Upstreamed successfully to Zephyr repository, available in release 1.7
+* Future work: port for E310
+* RISC-V repository: https://github.com/fractalclone/zephyr-riscv
+* Upstream repository: https://gerrit.zephyrproject.org
+* Privileged Spec: 1.9.1
+* User Spec: 2.1
+* ABI:
+* Links:
+
+# Operating systems
 
 ## Fedora ##
 
@@ -226,11 +393,11 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 * User Spec: 2.0
 * ABI:
 
-## Busybox ##
+## Busybox
 
-## Buildroot ##
+## Buildroot
 
-## FreeBSD ##
+## FreeBSD
 
 * Maintainer(s): Ruslan Bukin (FreeBSD)
 * Version: 11.0
@@ -245,7 +412,7 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
 https://riscv.org/wp-content/uploads/2016/01/Tues1445-freebsd-riscv-1.pdf
 
-## NetBSD ##
+## NetBSD
 
 * Maintainer(s): Matt Thomas (NetBSD), Reinoud Zandijk (NetBSD)
 * Version:
@@ -259,118 +426,9 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
-## seL4 ##
+# Compilers and runtimes for other languages
 
-* Maintainer(s): Hesham Almatary
-* Version:
-* Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.9 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team review before getting released.
-* Upstreaming status: In progress.
-* Future work: Benchmarking.
-* RISC-V repository: https://github.com/heshamelmatary/sel4-riscv (not updated since 2015)
-* Upstream repository: https://github.com/seL4/seL4
-* Privileged Spec: 1.7
-* User Spec: 2.0
-* ABI:
-* Links: http://heshamelmatary.blogspot.com/2015/07/howto-build-and-run-sel4-on-risc-v.html
-
-## RTEMS ##
-
-* Maintainer(s): Hesham Almatary
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository: https://github.com/heshamelmatary/rtems-riscv
-* Upstream repository: https://git.rtems.org/rtems/
-* Privileged Spec: 1.7
-* User Spec: 2.0
-* ABI:
-* Links: http://heshamelmatary.blogspot.com/2015/12/rtems-port-for-risc-v-withwithout-sel4.html
-
-
-## FreeRTOS ##
-
-* Maintainer(s):
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository:
-* Upstream repository:
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-
-## Apache Mynewt ##
-
-* Maintainer(s): James Pace, Runtime
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository:
-* Upstream repository:
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-* Links: https://riscv.org/wp-content/uploads/2016/07/Wed930_riscv_apachemynewt_v1.2.pdf
-
-## Zephyr ##
-
-* Maintainer(s): Jean-Paul Etienne
-* Version: 1.7.0
-* Status: Support for riscv32-qemu and pulpino
-* Upstreaming status: Upstreamed successfully to Zephyr repository, available in release 1.7
-* Future work: port for E310
-* RISC-V repository: https://github.com/fractalclone/zephyr-riscv
-* Upstream repository: https://gerrit.zephyrproject.org
-* Privileged Spec: 1.9.1
-* User Spec: 2.1
-* ABI:
-* Links:
-
-# Languages, Libraries, Runtimes #
-
-## Glibc ##
-
-* Maintainer(s):
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository: https://github.com/riscv/riscv-glibc
-* Upstream repository: https://sourceware.org/git/?p=glibc.git
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-
-## Newlib
-
-* Maintainer(s): Kito Cheng
-* Version: 2.25
-* Status:
-* Upstreaming status:
-* Future work: Prepare patches for review.
-* RISC-V repository: https://github.com/riscv/riscv-newlib
-* Upstream repository: git://sourceware.org/git/newlib-cygwin.git
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-
-## Musl ##
-
-* Maintainer(s):
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository:
-* Upstream repository:
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-
-## Go ##
+## Go
 
 * Maintainer(s): Benjamin Barenblat and Michael Pratt (Google)
 * Version: HEAD
@@ -383,7 +441,7 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
-## Ocaml ##
+## Ocaml
 
 * Maintainer(s): Nicolas Ojeda Bar
 * Version: 4.04.0
@@ -396,7 +454,7 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
-## Jikes RVM (Java Virtual Machine) ##
+## Jikes RVM (Java Virtual Machine)
 
 * Maintainer(s): Martin Maas (University of California, Berkeley)
 * Version:
@@ -409,7 +467,7 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
-## OpenJDK/HotSpot (Java Virtual Machine) ##
+## OpenJDK/HotSpot (Java Virtual Machine)
 
 * Maintainer(s): Michael Knyszek, Martin Maas (University of California, Berkeley)
 * Version:
@@ -419,52 +477,5 @@ https://github.com/jsonn/src (Git Mirror)
 * RISC-V repository:
 * Upstream repository:
 * Privileged Spec:
-* User Spec: 2.0
-* ABI:
-
-# Booting #
-
-## coreboot ##
-
-* Maintainer(s): Ron Minnich (Google), Jonathan Neuschäfer
-* Version: master
-* Status: runs on spike, lowRISC/Nexys4DDR. Linux doesn't quite work yet.
-* Upstreaming status: upstream
-* Future work:
-* RISC-V repository:
-* Upstream repository: https://review.coreboot.org/cgit/coreboot.git/
-* Privileged Spec: 1.9
-* User Spec: 2.0
-* ABI:
-
-More information:
-* https://riscv.org/wp-content/uploads/2016/01/Tues1345-riscvcoreboot.pdf
-* https://www.youtube.com/watch?v=-KnwZzbvp1c (coreboot on RISC-V, Ron Minnich, RISC-V workshop)
-* https://www.youtube.com/watch?v=CDNIWuf1jAk (coreboot on RISC-V, Ron Minnich, coreboot conference 2016)
-
-## UEFI ##
-
-* Maintainer(s): Abner Chang, Dong Wei (HP Enterprise)
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* RISC-V repository:
-* Upstream repository:
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-
-https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
-
-## Proxy Kernel/BBL ##
-
-* Maintainer(s):
-* Version:
-* Status:
-* Upstreaming status:
-* Future work:
-* Upstream repository: https://github.com/riscv/riscv-pk
-* Privileged Spec: 1.9.1
 * User Spec: 2.0
 * ABI:
