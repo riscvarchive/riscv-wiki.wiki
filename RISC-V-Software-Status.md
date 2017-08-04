@@ -13,6 +13,8 @@ to the list and fix inaccuracies.
 * [Compilers and runtimes for other languages](#compilers-and-runtimes-for-other-languages)
 * [Forth kernels](#forth-kernels)
 
+**We would like to enlist community help for the software ports in the [Help Wanted](#help-wanted) section.**
+
 # Simulators
 
 ## Spike
@@ -528,3 +530,10 @@ https://github.com/jsonn/src (Git Mirror)
 * Privileged Spec:
 * User Spec: 2.0
 * ABI: N/A
+
+# Help Wanted
+
+* V8
+* Node.js
+* Dart
+* Rust
