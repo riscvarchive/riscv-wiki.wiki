@@ -76,7 +76,6 @@ Please add to the list and fix inaccuracies.
 * YARVI: https://github.com/tommythorn/yarvi
 * Pulpino: https://github.com/pulp-platform/pulpino
 * PicoRV32: https://github.com/cliffordwolf/picorv32
-* ORCA: https://github.com/VectorBlox/orca
 * GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
 * Spike
 * QEMU
