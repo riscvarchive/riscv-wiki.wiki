@@ -11,7 +11,7 @@ Please add to the list and fix inaccuracies.
 * Maintainer(s): UCB BAR, SiFive
 * License: BSD
 * Version:
-* Repository URL: https://github.com/ucb-bar/rocket
+* Repository URL: https://github.com/freechipsproject/rocket-chip, https://github.com/sifive/freedom
 * Privileged Spec: 1.9.1
 * User Spec: 2.0
 * Links:
