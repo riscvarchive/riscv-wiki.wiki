@@ -77,6 +77,7 @@ Please add to the list and fix inaccuracies.
 * Pulpino: https://github.com/pulp-platform/pulpino
 * PicoRV32: https://github.com/cliffordwolf/picorv32
 * GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
+* OVPsim
 * Spike
 * QEMU
 * RISCVEMU
