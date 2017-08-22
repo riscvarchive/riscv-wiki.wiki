@@ -40,6 +40,17 @@ to the list and fix inaccuracies.
 * User Spec: 2.0
 * ABI:
 
+## Imperas
+ * Status: commercially supported solution
+ * Website: http://www.imperas.com/riscv
+ * Technology: JIT Code Morphing simulator running 1,000 MIPS speed with over 170 CPU models of all ISAs including 10+ RISC-V processor models
+ * RISC-V ISS Product: very fast simulation of any RISC-V core with semihosting and GDB/Eclipse debug
+ * RISC-V system emulator with library of over 200 components of Ethernet, USB, CAN, UARTs, and many other peripherals. Standard platforms available or develop your own virtual platforms
+ * Multicore debugger available for SMP and AMP heterogeneous multi-core and many-core systems
+ * Models boot standard OS such as FreeRTOS, Linux (under development)
+ * High Speed: there a parallel simulation option called QuantumLeap to make use of the host PC parallelism to gain max simulation speed
+ * Licensing: models available under Apache 2.0  open source license
+
 ## QEMU
 
 * Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear
