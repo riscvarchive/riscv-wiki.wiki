@@ -18,6 +18,7 @@ to the list and fix inaccuracies.
 # Simulators
 
 ## OVPsim
+
  * Status: freely available for non-commercial usage
  * Development: simulator, models and platforms actively being developed
  * Maintainer(s): Imperas Software (www.imperas.com)
@@ -41,6 +42,7 @@ to the list and fix inaccuracies.
 * ABI:
 
 ## Imperas
+
  * Status: commercially supported solution
  * Website: http://www.imperas.com/riscv
  * Technology: JIT Code Morphing simulator running 1,000 MIPS speed with over 170 CPU models of all ISAs including 10+ RISC-V processor models
@@ -174,6 +176,14 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Debug Spec Working Directory: https://github.com/riscv/riscv-debug-spec
 * Debug Spec: https://dev.sifive.com/documentation/risc-v-external-debug-support/
 * Supported Debug Spec version(s): 0.11, 0.13 in progress (both will be supported)
+
+## Imperas Multi Processor Debugger
+
+ * Status: commercially supported solution
+ * Website: http://www.imperas.com/riscv#debug
+ * Single core: simulator provides gdbServer for single core debug with GDB/Eclipse
+ * Multi-Core debug available in Eclipse to debug SMP and AMP heterogeneous multi-core systems including all processor instances and peripheral behavioral components
+ * Links: http://www.imperas.com/msdk-advanced-multicore-software-development-kit#Debug
 
 # C compilers and libraries
 
