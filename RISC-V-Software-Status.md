@@ -19,7 +19,7 @@ to the list and fix inaccuracies.
 
 ## OVPsim
  * Status: freely available for non-commercial usage
- * Development: models and platforms actively being developed
+ * Development: simulator, models and platforms actively being developed
  * Maintainer(s): Imperas Software (www.imperas.com)
  * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
  * Website: http://www.ovpworld.org/riscv
