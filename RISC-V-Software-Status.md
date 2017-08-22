@@ -17,6 +17,19 @@ to the list and fix inaccuracies.
 
 # Simulators
 
+## OVPsim
+ * Status: freely available for non-commercial usage
+ * Development: models and platforms actively being developed
+ * Maintainer(s): Imperas Software (www.imperas.com)
+ * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
+ * Website: http://www.ovpworld.org/riscv
+ * Privileged Spec: 1.10
+ * User Spec: 2.2
+ * Processor ISA subsets (under development): RV32M, RV32A, RV32F, RV32D, RV32E, RV32C, RV32G, RV64I, RV64M, RV64A, RV64F, RV64D, RV64E, RV64C, RV64G
+ * Cores modeled (under development): SiFive E31, E51; Andes: N25, NX25
+ * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2
+ * Licensing: models available under Apache 2.0 open source license
+
 ## Spike
 
 * Maintainer(s): Andrew Waterman (SiFive), Yunsup Lee (SiFive)
