@@ -75,10 +75,10 @@ Please add to the list and fix inaccuracies.
 * Shakti: https://bitbucket.org/casl/shakti_public
 * YARVI: https://github.com/tommythorn/yarvi
 * Pulpino: https://github.com/pulp-platform/pulpino
-* Imperas: Fast Processor Models: http://www.imperas.com/iss-the-imperas-instruction-set-simulator
+* Imperas: Fast Processor Models: http://www.imperas.com/riscv
 * PicoRV32: https://github.com/cliffordwolf/picorv32
 * GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
-* OVPsim: Open Virtual Platforms: http://www.ovpworld.org/ip-vendor-risc-v
+* OVPsim: Open Virtual Platforms: http://www.ovpworld.org/riscv
 * Spike
 * QEMU
 * RISCVEMU
