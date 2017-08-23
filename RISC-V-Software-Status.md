@@ -231,9 +231,8 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 ## Newlib
 
 * Maintainer(s): Kito Cheng
-* Version: 2.25
-* Status:
-* Upstreaming status:
+* Version: 2.5.0
+* Status: Upstream, RISC-V support available starting in 2.5.0
 * Future work: Prepare patches for review.
 * RISC-V repository: https://github.com/riscv/riscv-newlib
 * Upstream repository: git://sourceware.org/git/newlib-cygwin.git
