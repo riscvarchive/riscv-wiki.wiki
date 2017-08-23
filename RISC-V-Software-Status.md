@@ -206,8 +206,8 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 ## CompCert
 
 * Maintainer(s): Prashanth Mundkur (SRI)
-* Version: 2.6
-* Upstreaming status:
+* Version: 3.1
+* Upstreaming status: RISC-V support is upstream as of 3.1
 * Future work:
 * RISC-V repository: https://github.com/pmundkur/CompCert/blob/riscv-2.6-alpha/
 * Upstream repository: https://github.com/AbsInt/CompCert.git
