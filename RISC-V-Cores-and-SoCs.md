@@ -61,7 +61,18 @@ Please add to the list and fix inaccuracies.
 * License: BSD
 * Version:
 * Repository URL: https://github.com/lowRISC/lowrisc-chip
-* Core: Rocket version XXX
+* Core: RV32IM
+* Interconnects:
+* Blocks: 
+* Links:
+
+## VexRiscv
+
+* Maintainer(s): SpinalHDL
+* License: MIT License
+* Version:
+* Repository URL: https://github.com/SpinalHDL/VexRiscv
+* Core: 
 * Interconnects:
 * Blocks: 
 * Links:
