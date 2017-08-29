@@ -318,29 +318,30 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 * Maintainer(s): Hesham Almatary
 * Version:
-* Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.9 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team review before getting released.
+* Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.10 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team's review before getting officially released.
 * Upstreaming status: In progress.
 * Future work: Benchmarking.
-* RISC-V repository: https://github.com/heshamelmatary/sel4-riscv (not updated since 2015)
+* RISC-V repository: https://github.com/heshamelmatary/sel4riscv-manifest/blob/master/sel4test-03062017.xml
 * Upstream repository: https://github.com/seL4/seL4
-* Privileged Spec: 1.7
-* User Spec: 2.0
+* Privileged Spec: 1.10
+* User Spec: 2.1
 * ABI:
-* Links: http://heshamelmatary.blogspot.com/2015/07/howto-build-and-run-sel4-on-risc-v.html
+* Links: http://heshamelmatary.blogspot.com.au/2017/06/update-sel4risc-v-smp-support-sel4.html
 
 ## RTEMS
 
 * Maintainer(s): Hesham Almatary
 * Version:
-* Status:
-* Upstreaming status:
+* Status: RTEMS/RISC-V toolchain can be built from RTEMS Source Builder. During a GSoC'17 project, some progress has been done to get ticker and hello world samples working on HiFive1 board. 
+* Upstreaming status: In progress.
 * Future work:
 * RISC-V repository: https://github.com/heshamelmatary/rtems-riscv
 * Upstream repository: https://git.rtems.org/rtems/
-* Privileged Spec: 1.7
-* User Spec: 2.0
+* Privileged Spec: 1.10
+* User Spec: 2.1
 * ABI:
 * Links: http://heshamelmatary.blogspot.com/2015/12/rtems-port-for-risc-v-withwithout-sel4.html
+https://embeddedden.blogspot.de/2017/08/gsoc-2017-results-rtems-for-hifive1.html
 
 ## FreeRTOS
 
