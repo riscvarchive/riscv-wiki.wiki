@@ -24,7 +24,6 @@ Please add to the list and fix inaccuracies.
 * Repository URL: https://github.com/vectorblox/orca
 * User Spec: RV32IM
 
-
 ## PULPino
 
 * Maintainners: ETH Zurich and and Università di Bologna
@@ -41,6 +40,15 @@ Please add to the list and fix inaccuracies.
 * Repository URL: https://github.com/onchipuis/mriscv
 * Links: https://github.com/onchipuis
 * User Spec: RV32I(?)
+
+## VexRiscv
+
+* Maintainers: SpinalHDL
+* Lincese: MIT
+* Version:
+* Repository URL: https://github.com/SpinalHDL/VexRiscv
+* Links: https://github.com/onchipuis
+* User Spec: RV32I[M]
 
 # SoCs
 
@@ -66,14 +74,14 @@ Please add to the list and fix inaccuracies.
 * Blocks: 
 * Links:
 
-## VexRiscv
+## Briey
 
 * Maintainer(s): SpinalHDL
 * License: MIT License
 * Version:
 * Repository URL: https://github.com/SpinalHDL/VexRiscv
-* Core: 
-* Interconnects:
+* Core: VexRiscv
+* Interconnects: AXI4 / APB3
 * Blocks: 
 * Links:
 
