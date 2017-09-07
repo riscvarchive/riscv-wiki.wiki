@@ -57,7 +57,7 @@ Please add to the list and fix inaccuracies.
 * Version:
 * Repository URL: https://github.com/roalogic/RV12
 * Privileged Spec: 1.9.1
-* User Spec: 2.0
+* User Spec: 2.1
 * Links: https://roalogic.com
 
 # SoCs
