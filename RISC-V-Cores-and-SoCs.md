@@ -35,7 +35,7 @@ Please add to the list and fix inaccuracies.
 ## OPenV/mriscv
 
 * Maintainers: OnChipUIS
-* Lincese: MIT
+* License: MIT
 * Version:
 * Repository URL: https://github.com/onchipuis/mriscv
 * Links: https://github.com/onchipuis
@@ -44,11 +44,21 @@ Please add to the list and fix inaccuracies.
 ## VexRiscv
 
 * Maintainers: SpinalHDL
-* Lincese: MIT
+* License: MIT
 * Version:
 * Repository URL: https://github.com/SpinalHDL/VexRiscv
 * Links: https://github.com/onchipuis
 * User Spec: RV32I[M]
+
+## Roa Logic RV12
+
+* Maintainer(s): Roa Logic
+* License: [Non-Commercial License](https://roalogic.com/wp-content/licenses/Non-Commercial_License_Agreement.html)
+* Version:
+* Repository URL: https://github.com/roalogic/RV12
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* Links: https://roalogic.com
 
 # SoCs
 
