@@ -60,6 +60,17 @@ Please add to the list and fix inaccuracies.
 * User Spec: 2.1
 * Links: https://roalogic.com
 
+## SCR1
+
+* Maintainer(s): Syntacore
+* License: Solderpad Hardware License, Version 0.51
+* Version:
+* Repository URL: https://github.com/syntacore/scr1
+* SDK URL: https://github.com/syntacore/scr1-sdk
+* Privileged Spec: 1.10
+* User Spec: 2.2, RV32I/E[MC]
+* Links: http://syntacore.com
+
 # SoCs
 
 ## Rocket Chip
