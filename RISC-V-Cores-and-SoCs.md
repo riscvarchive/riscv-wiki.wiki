@@ -63,7 +63,7 @@ Please add to the list and fix inaccuracies.
 ## SCR1
 
 * Maintainer(s): Syntacore
-* License: Solderpad Hardware License, Version 0.51
+* License: [Solderpad Hardware License, Version 0.51](http://solderpad.org/licenses/SHL-0.51/)
 * Version:
 * Repository URL: https://github.com/syntacore/scr1
 * SDK URL: https://github.com/syntacore/scr1-sdk
