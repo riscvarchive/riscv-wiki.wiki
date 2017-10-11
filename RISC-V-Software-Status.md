@@ -189,7 +189,7 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 ## GCC
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive), Kito Cheng (Andestech)
 * Version: 7.1
 * Upstreaming status: Upstream as of 7.1 release
 * Future work:
@@ -230,7 +230,7 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 
 ## Newlib
 
-* Maintainer(s): Kito Cheng
+* Maintainer(s): Kito Cheng (Andestech)
 * Version: 2.5.0
 * Status: Upstream, RISC-V support available starting in 2.5.0
 * Future work: Prepare patches for review.
