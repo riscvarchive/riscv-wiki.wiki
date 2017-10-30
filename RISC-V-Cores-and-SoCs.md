@@ -47,7 +47,7 @@ Please add to the list and fix inaccuracies.
 * License: MIT
 * Version:
 * Repository URL: https://github.com/SpinalHDL/VexRiscv
-* Links: https://github.com/onchipuis
+* Links: https://github.com/SpinalHDL/VexRiscv
 * User Spec: RV32I[M]
 
 ## Roa Logic RV12
