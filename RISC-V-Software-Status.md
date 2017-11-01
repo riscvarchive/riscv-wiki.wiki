@@ -331,17 +331,17 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 ## RTEMS
 
 * Maintainer(s): Hesham Almatary
-* Version:
-* Status: RTEMS/RISC-V toolchain can be built from RTEMS Source Builder. During a GSoC'17 project, some progress has been done to get ticker and hello world samples working on HiFive1 board. 
-* Upstreaming status: In progress.
-* Future work:
-* RISC-V repository: https://github.com/heshamelmatary/rtems-riscv
+* Version: 4.12
+* Status: Works for RV32 and RV64, on Spike.
+* Upstreaming status: Done.
+* Future work: SMP, optimization and more BSP (HW boards, IO, etc) support.
+* RISC-V repository:
 * Upstream repository: https://git.rtems.org/rtems/
 * Privileged Spec: 1.10
 * User Spec: 2.1
 * ABI:
-* Links: http://heshamelmatary.blogspot.com/2015/12/rtems-port-for-risc-v-withwithout-sel4.html
-https://embeddedden.blogspot.de/2017/08/gsoc-2017-results-rtems-for-hifive1.html
+* Links: http://heshamelmatary.blogspot.com.au/2017/10/risc-v-rtems-port-is-upstream.html
+
 
 ## FreeRTOS
 
