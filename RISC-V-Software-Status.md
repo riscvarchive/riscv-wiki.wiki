@@ -492,9 +492,9 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.2
 * ABI: N/A due to no C integration
 
-## Ocaml
+## OCaml
 
-* Maintainer(s): Nicolas Ojeda Bar
+* Maintainer(s): Nicolás Ojeda Bär
 * Version: 4.04.0
 * Status:
 * Upstreaming status:
