@@ -8,12 +8,12 @@ Please add to the list and fix inaccuracies.
 
 ## Rocket
 
-* Maintainer(s): UCB BAR, SiFive
+* Maintainer(s): SiFive, UCB BAR
 * License: BSD
 * Version:
 * Repository URL: https://github.com/freechipsproject/rocket-chip, https://github.com/sifive/freedom
-* Privileged Spec: 1.9.1
-* User Spec: 2.0
+* Privileged Spec: 1.11-draft
+* User Spec: 2.3-draft
 * Links:
 
 ## ORCA
@@ -75,11 +75,11 @@ Please add to the list and fix inaccuracies.
 
 ## Rocket Chip
 
-* Maintainer(s): UCB BAR, SiFive
+* Maintainer(s): SiFive, UCB BAR
 * License: BSD
 * Version:
-* Repository URL: https://github.com/ucb-bar/rocket-chip
-* Core: Rocket version XXX
+* Repository URL: https://github.com/freechipsproject/rocket-chip
+* Core: Rocket
 * Interconnects:
 * Blocks: 
 * Links:
