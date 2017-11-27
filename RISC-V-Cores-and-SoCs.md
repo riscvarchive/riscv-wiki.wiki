@@ -18,7 +18,7 @@ Please add to the list and fix inaccuracies.
 
 ## ORCA
 
-* Maitainer(s): VectorBlox
+* Maitainer: VectorBlox
 * Lincese: 3-claude BSD license
 * Version: 
 * Repository URL: https://github.com/vectorblox/orca
@@ -26,7 +26,7 @@ Please add to the list and fix inaccuracies.
 
 ## PULPino
 
-* Maintainners: ETH Zurich and and Università di Bologna
+* Maintainers: ETH Zurich and and Università di Bologna
 * License: SOLDERPAD HARDWARE LICENSE version 0.51 (similar to Apache 2.0)
 * Version:
 * Repository URL: https://github.com/pulp-platform/pulpino
