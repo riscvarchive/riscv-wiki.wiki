@@ -169,13 +169,13 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Version: 0.10.0-dev
 * Upstreaming status: Not started
 * Future work: 
-  Waiting for spec to stabilize 
-  rebasing on latest OpenOCD 0.10.0
+** Implementing System Bus Access
+** Implementing semihosting and/or proxied syscalls
 * RISC-V repository: https://github.com/riscv/riscv-openocd
 * Upstream repository: https://sourceforge.net/p/openocd/code/ci/master/tree/
 * Debug Spec Working Directory: https://github.com/riscv/riscv-debug-spec
-* Debug Spec: https://dev.sifive.com/documentation/risc-v-external-debug-support/
-* Supported Debug Spec version(s): 0.11, 0.13 in progress (both will be supported)
+* Debug Spec: https://github.com/riscv/riscv-debug-spec/blob/0.13/riscv-debug-spec.pdf
+* Supported Debug Spec version(s): 0.11, 0.13
 
 ## Imperas Multi Processor Debugger
 
