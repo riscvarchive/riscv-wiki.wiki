@@ -169,8 +169,8 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Version: 0.10.0-dev
 * Upstreaming status: Not started
 * Future work: 
-** Implementing System Bus Access
-** Implementing semihosting and/or proxied syscalls
+  * Implementing System Bus Access
+  * Implementing semihosting and/or proxied syscalls
 * RISC-V repository: https://github.com/riscv/riscv-openocd
 * Upstream repository: https://sourceforge.net/p/openocd/code/ci/master/tree/
 * Debug Spec Working Directory: https://github.com/riscv/riscv-debug-spec
