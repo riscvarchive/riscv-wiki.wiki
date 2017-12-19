@@ -17,6 +17,16 @@ to the list and fix inaccuracies.
 
 # Simulators
 
+## DBT-RISE-RISCV
+
+* Maintainer(s): MINRES Technologies (www.minres.com)
+* Version: HEAD
+* Future work: cycle estiamtion, code coverage collection, full suppport of rv64 and base ISA extensions
+* Upstream repository: https://github.com/Minres/DBT-RISE-RISCV
+* Privileged Spec: 1.10
+* User Spec: 2.2
+* Licensing: BSD-3-Clause
+
 ## OVPsim
 
  * Status: freely available for non-commercial usage
