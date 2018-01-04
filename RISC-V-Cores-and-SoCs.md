@@ -18,7 +18,7 @@ Please add to the list and fix inaccuracies.
 
 ## ORCA
 
-* Maitainer: VectorBlox
+* Maintainer: VectorBlox
 * License: 3-clause BSD license
 * Version: 
 * Repository URL: https://github.com/vectorblox/orca
