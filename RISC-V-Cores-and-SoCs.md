@@ -19,7 +19,7 @@ Please add to the list and fix inaccuracies.
 ## ORCA
 
 * Maitainer: VectorBlox
-* Lincese: 3-claude BSD license
+* License: 3-clause BSD license
 * Version: 
 * Repository URL: https://github.com/vectorblox/orca
 * User Spec: RV32IM
