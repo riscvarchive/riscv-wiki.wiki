@@ -314,13 +314,13 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 ## Linux Kernel ##
 
-* Maintainer(s): Andrew Waterman (SiFive), Albert Ou (SiFive)
-* Version: 4.11
-* Upstreaming status: Not submitted yet
+* Maintainer(s): Andrew Waterman (SiFive), Albert Ou (SiFive), Palmer Dabbelt (SiFive)
+* Version: 4.15
+* Upstreaming status: Merged
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-linux
 * Upstream repository: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
-* Privileged Spec: 1.9.1
+* Privileged Spec: 1.10
 * User Spec: 2.0
 * ABI:
 
