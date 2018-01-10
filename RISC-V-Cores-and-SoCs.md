@@ -100,7 +100,7 @@ Please add to the list and fix inaccuracies.
 * Maintainer(s): SpinalHDL
 * License: MIT License
 * Version:
-* Repository URL: https://github.com/SpinalHDL/VexRiscv
+* Repository URL: https://github.com/SpinalHDL/VexRiscv#briey-soc
 * Core: VexRiscv
 * Interconnects: AXI4 / APB3
 * Blocks: 
