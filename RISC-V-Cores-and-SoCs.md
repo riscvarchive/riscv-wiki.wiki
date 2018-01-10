@@ -108,13 +108,15 @@ Please add to the list and fix inaccuracies.
 
 # Chips
 
-Include a chip if it has been fabricated and is either available for sale, available for preorder, or running production workloads internally, and if it has at least one RISC-V hard core (no FPGAs, but controller cores in non-CPU products are allowed).
+Include a chip if it has been fabricated and is either available for sale, available for preorder, or running production workloads internally, and if it has at least one RISC-V hard core (no FPGAs, but non-"SoC" products 
+ with controller cores are allowed).
 
 ## FE310-G000
 
 * Vendor: SiFive
 * Core: Rocket
 * ISA: RV32IMAC
+* Availability: public since 2016Q4
 * Used for: HiFive1 Arduino board
 * Links: https://static.dev.sifive.com/FE310-G000.pdf
 
