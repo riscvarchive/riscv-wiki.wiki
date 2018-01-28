@@ -188,6 +188,16 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Debug Spec: https://github.com/riscv/riscv-debug-spec/blob/0.13/riscv-debug-spec.pdf
 * Supported Debug Spec version(s): 0.11, 0.13
 
+## GNU MCU Eclipse OpenOCD
+
+A binary distribution of OpenOCD with support for RISC-V.
+
+* Maintainer(s): Liviu Ionescu
+* Web: https://gnu-mcu-eclipse.github.io/openocd/
+* Repository: https://github.com/gnu-mcu-eclipse/openocd
+* Build: https://github.com/gnu-mcu-eclipse/openocd-build
+* Binary package installer: https://www.npmjs.com/package/@gnu-mcu-eclipse/openocd 
+
 ## Imperas Multi Processor Debugger
 
  * Status: commercially supported solution
@@ -211,6 +221,16 @@ https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
 * Privileged Spec: 1.9.1
 * User Spec: 2.0
 * ABI:
+
+## GNU MCU Eclipse RISC-V Embedded GCC (riscv-none-embed-gcc)
+
+A binary distribution of the RISC-V toolchain, intended for bare-metal embedded applications.
+
+* Maintainer(s): Liviu Ionescu
+* Web: https://gnu-mcu-eclipse.github.io/toolchain/riscv/
+* Repository: https://github.com/gnu-mcu-eclipse/riscv-none-gcc
+* Build: https://github.com/gnu-mcu-eclipse/riscv-none-gcc-build
+* Binary package installer: https://www.npmjs.com/package/@gnu-mcu-eclipse/riscv-none-gcc 
 
 ## clang
 
@@ -580,10 +600,13 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## GNU MCU Eclipse
 
+An open source project that includes a family of Eclipse plug-ins and tools for multi-platform embedded development, based on GNU toolchains; includes support for RISC-V.
+
 * Maintainer(s): Liviu Ionescu
 * Status: stable
 * Web: https://gnu-mcu-eclipse.github.io
 * Repositories: https://github.com/gnu-mcu-eclipse
+* Binary distribution: https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
 
 # Help Wanted
 
