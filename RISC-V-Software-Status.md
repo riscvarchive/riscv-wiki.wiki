@@ -12,6 +12,7 @@ to the list and fix inaccuracies.
 * [Operating systems](#operating-systems)
 * [Compilers and runtimes for other languages](#compilers-and-runtimes-for-other-languages)
 * [Forth kernels](#forth-kernels)
+* [IDEs](#ides)
 
 **We would like to enlist community help for the software ports in the [Help Wanted](#help-wanted) section.**
 
@@ -574,6 +575,15 @@ https://github.com/jsonn/src (Git Mirror)
 * Privileged Spec:
 * User Spec: 2.0
 * ABI: N/A
+
+# IDEs
+
+## GNU MCU Eclipse
+
+* Maintainer(s): Liviu Ionescu
+* Status: stable
+* Web: https://gnu-mcu-eclipse.github.io
+* Repositories: https://github.com/gnu-mcu-eclipse
 
 # Help Wanted
 
