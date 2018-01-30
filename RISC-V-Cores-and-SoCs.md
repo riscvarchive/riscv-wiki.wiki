@@ -135,6 +135,6 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * OVPsim: Open Virtual Platforms: http://www.ovpworld.org/riscv
 * Spike
 * QEMU
-* RISCVEMU
+* RISCVEMU: FAST RISC-V full-system emulator: https://bellard.org/riscvemu
 * Gem5
 * emul8
