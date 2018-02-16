@@ -35,11 +35,12 @@ to the list and fix inaccuracies.
  * Maintainer(s): Imperas Software (www.imperas.com)
  * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
  * Website: http://www.ovpworld.org/riscv
- * Privileged Spec: 1.10
- * User Spec: 2.2
- * Processor ISA subsets available: RV32M, RV32A, RV32F, RV32D, RV32E, RV32C, RV32G, RV64I, RV64M, RV64A, RV64F, RV64D, RV64E, RV64C, RV64G
- * Cores modeled: SiFive E31, E51; Andes: N25, NX25
- * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2
+ * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
+ * User Spec: 2.2, 2.3 (draft Feb 2018)
+ * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
+ * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
+ * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
+ * Models boot standard OS such as FreeRTOS, Linux
  * Licensing: models available under Apache 2.0 open source license
 
 ## Spike
@@ -56,11 +57,16 @@ to the list and fix inaccuracies.
 
  * Status: commercially supported solution
  * Website: http://www.imperas.com/riscv
+ * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
+ * User Spec: 2.2, 2.3 (draft Feb 2018)
+ * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
+ * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
+ * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
  * Technology: JIT Code Morphing simulator running 1,000 MIPS speed with over 170 CPU models of all ISAs including 10+ RISC-V processor models
  * RISC-V ISS Product: very fast simulation of any RISC-V core with semihosting and GDB/Eclipse debug
  * RISC-V system emulator with library of over 200 components of Ethernet, USB, CAN, UARTs, and many other peripherals. Standard platforms available or develop your own virtual platforms
  * Multicore debugger available for SMP and AMP heterogeneous multi-core and many-core systems
- * Models boot standard OS such as FreeRTOS, Linux (under development)
+ * Models boot standard OS such as FreeRTOS, Linux
  * High Speed: there a parallel simulation option called QuantumLeap to make use of the host PC parallelism to gain max simulation speed
  * Licensing: models available under Apache 2.0  open source license
 
