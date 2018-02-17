@@ -481,6 +481,19 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 * User Spec: 2.0
 * ABI:
 
+## OpenWrt ##
+
+* Maintainer(s): Zoltan Herpai 
+* Version: snapshots/trunk
+* Status: Minor issues in userland, toolchain built with GCC7.3 / musl 1.18a6
+* Upstreaming status: Out of tree
+* Future work: -
+* RISC-V repository: https://github.com/wigyori/openwrt/tree/riscv
+* Upstream repository: -
+* Privileged Spec: 
+* User Spec: 2.0
+* ABI:
+
 ## Busybox
 
 ## Buildroot
