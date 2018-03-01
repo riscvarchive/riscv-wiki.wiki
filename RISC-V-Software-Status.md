@@ -255,9 +255,8 @@ A binary distribution of the RISC-V toolchain, intended for bare-metal embedded 
 ## Glibc ##
 
 * Maintainer(s):
-* Version:
-* Status:
-* Upstreaming status:
+* Version: 2.27
+* Status: Upstream, RISC-V support available starting in 2.27
 * Future work:
 * RISC-V repository: https://github.com/riscv/riscv-glibc
 * Upstream repository: https://sourceware.org/git/?p=glibc.git
