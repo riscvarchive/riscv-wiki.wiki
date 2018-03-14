@@ -131,6 +131,7 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * Pulpino: https://github.com/pulp-platform/pulpino
 * Imperas: Fast Processor Models: http://www.imperas.com/riscv
 * PicoRV32: https://github.com/cliffordwolf/picorv32
+* HummingBird E200：https://github.com/SI-RISCV/e200_opensource
 * GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
 * OVPsim: Open Virtual Platforms: http://www.ovpworld.org/riscv
 * Spike
