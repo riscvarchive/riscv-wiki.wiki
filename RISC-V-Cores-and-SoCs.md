@@ -71,6 +71,17 @@ Please add to the list and fix inaccuracies.
 * User Spec: 2.2, RV32I/E[MC]
 * Links: http://syntacore.com
 
+## Hummingbird E200
+
+* Maintainer(s): Bob Hu
+* License: [Apache License 2.0](http://www.apache.org/licenses/)
+* Version:
+* Repository URL: https://github.com/SI-RISCV/e200_opensource
+* SDK URL: https://github.com/SI-RISCV/e200_opensource/sirv-e-sdk
+* Privileged Spec: 1.10
+* User Spec: 2.2, RV32IMAC
+* Links: 
+
 # SoCs
 
 ## Rocket Chip
@@ -131,7 +142,6 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * Pulpino: https://github.com/pulp-platform/pulpino
 * Imperas: Fast Processor Models: http://www.imperas.com/riscv
 * PicoRV32: https://github.com/cliffordwolf/picorv32
-* HummingBird E200：https://github.com/SI-RISCV/e200_opensource
 * GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
 * OVPsim: Open Virtual Platforms: http://www.ovpworld.org/riscv
 * Spike
