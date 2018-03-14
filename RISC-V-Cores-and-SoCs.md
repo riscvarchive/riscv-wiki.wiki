@@ -77,7 +77,7 @@ Please add to the list and fix inaccuracies.
 * License: [Apache License 2.0](http://www.apache.org/licenses/)
 * Version:
 * Repository URL: https://github.com/SI-RISCV/e200_opensource
-* SDK URL: https://github.com/SI-RISCV/e200_opensource/sirv-e-sdk
+* SDK URL: https://github.com/SI-RISCV/e200_opensource/tree/master/sirv-e-sdk
 * Privileged Spec: 1.10
 * User Spec: 2.2, RV32IMAC
 * Links: 
