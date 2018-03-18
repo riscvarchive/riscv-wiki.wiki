@@ -480,6 +480,21 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 * User Spec: 2.0
 * ABI:
 
+## Parabola GNU/Linux-libre ##
+
+* Maintainer(s): Andreas Grapentin (University of Potsdam, HPI)
+* Version: rolling
+* Status: complete base-devel cross-makepkg chroot
+* Upstreaming status: 
+* Future work: pacstrap bootable base VM 
+* RISC-V repository: https://github.com/oaken-source/parabola-riscv64-bootstrap
+* Upstream repository: https://git.parabola.nu/abslibre.git
+* Privileged Spec:
+* User Spec: 2.0
+* ABI: stable
+* Links:
+    * https://parabola.nu
+
 ## OpenWrt ##
 
 * Maintainer(s): Zoltan Herpai 
