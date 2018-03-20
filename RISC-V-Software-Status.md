@@ -22,7 +22,7 @@ to the list and fix inaccuracies.
 
 * Maintainer(s): MINRES Technologies (www.minres.com)
 * Version: HEAD
-* Future work: cycle estiamtion, code coverage collection, full suppport of rv64 and base ISA extensions
+* Future work: cycle estimation, code coverage collection, full support of rv64 and base ISA extensions
 * Upstream repository: https://github.com/Minres/DBT-RISE-RISCV
 * Privileged Spec: 1.10
 * User Spec: 2.2
