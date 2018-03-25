@@ -131,6 +131,15 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * Used for: HiFive1 Arduino board
 * Links: https://static.dev.sifive.com/FE310-G000.pdf
 
+## Freedom U540
+
+* Vendor: SiFive
+* CORE: U54 (4 cores), E51 (1 management core) 
+* ISA: RV64GC (application cores), RV64IMAC (management core)
+* Used for: HiFive Unleashed development board
+* Availability: announced 2018Q1, available for preorder
+* Links: https://www.sifive.com/products/hifive-unleashed/
+
 # Emulators and Simulators
 
 # TODO: Flesh out these entries
