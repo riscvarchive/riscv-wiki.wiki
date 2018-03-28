@@ -125,7 +125,7 @@ Include a chip if it has been fabricated and is either available for sale, avail
 ## FE310-G000
 
 * Vendor: SiFive
-* Core: Rocket
+* Core: E31
 * ISA: RV32IMAC
 * Availability: public since 2016Q4
 * Used for: HiFive1 Arduino board
