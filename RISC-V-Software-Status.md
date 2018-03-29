@@ -601,6 +601,14 @@ https://github.com/jsonn/src (Git Mirror)
 * RISC-V repository: https://svn.freepascal.org/cgi-bin/viewvc.cgi/branches/laksen/riscv/trunk/
 * Upstream repositry: https://svn.freepascal.org/cgi-bin/viewvc.cgi/trunk/
 
+## Nim
+
+* Maintainer(s): Andreas Rumpf and others
+* Version: 0.18.1
+* Status: Initial support added
+* RISC-V repository: same as upstream
+* Upstream repository: https://nim-lang.org/
+
 ## Forth kernels
 
 ### muForth
