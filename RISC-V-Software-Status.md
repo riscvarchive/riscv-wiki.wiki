@@ -601,9 +601,9 @@ https://github.com/jsonn/src (Git Mirror)
 * RISC-V repository: https://svn.freepascal.org/cgi-bin/viewvc.cgi/branches/laksen/riscv/trunk/
 * Upstream repositry: https://svn.freepascal.org/cgi-bin/viewvc.cgi/trunk/
 
-# Forth kernels
+## Forth kernels
 
-## muForth
+### muForth
 
 * Maintainer(s): David Frech
 * Version:
@@ -616,7 +616,7 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec:
 * ABI: N/A
 
-## lbForth
+### lbForth
 
 * Maintainer(s): Lars Brinkhoff
 * Version:
