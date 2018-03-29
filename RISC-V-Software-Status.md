@@ -440,7 +440,7 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 * Maintainer(s): Manuel A. Fernandez Montecelo
 * Version: unstable (sid)
-* Status: The toolchain is in flux, ABI not always up-to-date
+* Status: GCC and binutils for RISC-V are available in Unstable
 * Upstreaming status: Out of tree
 * Future work: -
 * RISC-V repository: -
