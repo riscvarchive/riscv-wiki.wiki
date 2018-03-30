@@ -82,6 +82,16 @@ Please add to the list and fix inaccuracies.
 * User Spec: 2.2, RV32IMAC
 * Links: 
 
+## Shakti
+
+* Maintainer (s): IIT Madras
+* License: BSD
+* Version: 1.0
+* Repository URL: https://bitbucket.org/casl/shakti_public, https://bitbucket.org/casl/c-class
+* Privileged Spec: 1.10
+* User Spec: 2.2, RV64IMAFD
+* Links: 
+
 # SoCs
 
 ## Rocket Chip
