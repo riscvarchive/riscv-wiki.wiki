@@ -354,10 +354,10 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 * Maintainer(s): Hesham Almatary
 * Version:
-* Status: Currently have a 64-bit port (both seL4 and RISC-V), compatible with 1.10 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team's review before getting officially released.
+* Status: Currently have 32-bit and 64-bit port, compatible with 1.10 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team's review before getting officially released.
 * Upstreaming status: In progress.
 * Future work: Benchmarking.
-* RISC-V repository: https://github.com/heshamelmatary/sel4riscv-manifest/blob/master/sel4test-03062017.xml
+* RISC-V repository: https://github.com/heshamelmatary/sel4riscv-manifest/blob/master/sel4test-06032018.xml
 * Upstream repository: https://github.com/seL4/seL4
 * Privileged Spec: 1.10
 * User Spec: 2.1
