@@ -559,9 +559,9 @@ https://github.com/jsonn/src (Git Mirror)
 ## OCaml
 
 * Maintainer(s): Nicolás Ojeda Bär
-* Version: 4.04.0
+* Version: 4.06.1
 * Status:
-* Upstreaming status:
+* Upstreaming status: maybe 2018
 * Future work:
 * RISC-V repository: https://github.com/nojb/riscv-ocaml
 * Upstream repository: https://github.com/ocaml/ocaml
