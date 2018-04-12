@@ -408,17 +408,16 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 ## Zephyr
 
-* Maintainer(s): Jean-Paul Etienne
+* Maintainer(s): Karol Gugala (Antmicro), Peter Gielda (Antmicro), Jean-Paul Etienne
 * Version: 1.7.0
-* Status: Support for riscv32-qemu and pulpino
-* Upstreaming status: Upstreamed successfully to Zephyr repository, available in release 1.7
-* Future work: port for E310
-* RISC-V repository: https://github.com/fractalclone/zephyr-riscv
-* Upstream repository: https://gerrit.zephyrproject.org
+* Status: Support for riscv32-qemu, pulpino, HiFive1
+* Upstreaming status: Done
+* Future work: port for Microsemi Mi-V, RISC-V Badge
+* Upstream repository: https://github.com/zephyrproject-rtos/zephyr/
 * Privileged Spec: 1.9.1
 * User Spec: 2.1
 * ABI:
-* Links:
+* Links: http://docs.zephyrproject.org/boards/riscv32/index.html
 
 # Operating systems
 
