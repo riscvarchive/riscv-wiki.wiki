@@ -168,3 +168,4 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * RISCVEMU: FAST RISC-V full-system emulator: https://bellard.org/riscvemu
 * Gem5
 * emul8
+* Riscy-SoC: https://github.com/AleksandarKostovic/Riscy-SoC
