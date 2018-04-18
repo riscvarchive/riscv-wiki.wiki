@@ -352,10 +352,10 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 ## seL4
 
-* Maintainer(s): Hesham Almatary
-* Version:
-* Status: Currently have 32-bit and 64-bit port, compatible with 1.10 privileged spec. sel4test project passes (almost) all tests (Spike, QEMU and FPGA/Rocket). The port needs to go under seL4 team's review before getting officially released.
-* Upstreaming status: In progress.
+* Maintainer(s): Hesham Almatary and Data61/CSIRO
+* Version: 9.0.1
+* Status: Merged upstream.
+* Upstreaming status: Done.
 * Future work: Benchmarking.
 * RISC-V repository: https://github.com/heshamelmatary/sel4riscv-manifest/blob/master/sel4test-06032018.xml
 * Upstream repository: https://github.com/seL4/seL4
