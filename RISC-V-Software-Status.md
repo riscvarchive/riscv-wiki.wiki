@@ -18,6 +18,20 @@ to the list and fix inaccuracies.
 
 # Simulators
 
+## Renode
+
+* Maintainer: Antmicro Ltd (http://antmicro.com)
+* Status: fully open source, with commercial support
+* Website: http://renode.io
+* Upstream repository: https://github.com/renode/renode
+* Privileged Spec: 1.10, 1.9.1
+* User Spec: 2.2
+* Support for full SoC emulation, runs unmodified software, fully deterministic execution
+* Integration with popular tools like GDB, Eclipse, Robot Framework, Wireshark etc
+* Support for multinode environments, with wired and wireless communication
+* Also supports ARM Cortex-A, ARM Cortex-M, X86 and PowerPC
+* Licensing: MIT
+
 ## DBT-RISE-RISCV
 
 * Maintainer(s): MINRES Technologies (www.minres.com)
