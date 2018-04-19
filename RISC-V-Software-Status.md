@@ -533,7 +533,7 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 * Upstreaming status: RISC-V support in FreeBSD 11.0
 * Future work: FreeBSD ports system
 * Upstream repository: https://github.com/freebsd/freebsd (Mirror)
-* Privileged Spec: 1.9
+* Privileged Spec: 1.10
 * User Spec: 2.0
 * ABI:
 * Links: https://wiki.freebsd.org/riscv
