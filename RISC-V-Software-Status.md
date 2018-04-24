@@ -650,6 +650,14 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI: N/A
 
+### Mecrisp-Quintus
+
+* Maintainer(s): Matthias Koch
+* Version: 0.4
+* Status: Experimental
+* Upstream repository: http://mecrisp.sourceforge.net/
+* Architecture: RV32IM
+
 # IDEs
 
 ## GNU MCU Eclipse
