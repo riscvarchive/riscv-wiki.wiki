@@ -86,14 +86,17 @@ to the list and fix inaccuracies.
 
 ## QEMU
 
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear
-* Version: 2.7.50
-* Upstreaming status: Patches submitted (linux-user mode). Patches will need to be revised based on reviewer feedback.
-* Future work: PLIC support. Upstreaming system mode (after privileged spec stabilizes, per upstream request)
+* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear and Michael Clark (SiFive).
+* Version: 2.12.0
+* Upstreaming status: upstream
+* Future work:
+ * Runtime changes to `misa` to model instruction set subsets.
+ * SPI, GPIO support for SiFive E series.
+ * Cadence Ethernet for SiFive U series.
 * RISC-V repository: https://github.com/riscv/riscv-qemu
 * Upstream repository: http://git.qemu.org/qemu.git
-* Privileged Spec: 1.9.1
-* User Spec: 2.0
+* Privileged Spec: 1.9.1, 1.10
+* User Spec: 2.2
 * ABI:
 
 ## gem5
