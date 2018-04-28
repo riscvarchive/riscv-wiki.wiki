@@ -164,7 +164,7 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * GRVI: Gray Reasearch, LLC: http://fpga.org/grvi-phalanx/
 * OVPsim: Open Virtual Platforms: http://www.ovpworld.org/riscv
 * Spike
-* QEMU
+* QEMU: QEMU with RISC-V (RV64G, RV32G) Emulation Support : https://github.com/riscv/riscv-qemu
 * RISCVEMU: FAST RISC-V full-system emulator: https://bellard.org/riscvemu
 * Gem5
 * emul8
