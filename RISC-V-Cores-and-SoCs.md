@@ -126,6 +126,15 @@ Please add to the list and fix inaccuracies.
 * Interconnects: AXI4 / APB3
 * Blocks: 
 * Links:
+## Riscy
+* Maintainer(s): AleksandarKostovic
+* License: none
+* Version:
+* Repository URL: https://github.com/AleksandarKostovic/Riscy-SoC
+* Core: RV64
+* Interconnects: 
+* Blocks: 
+* Links:
 
 # Chips
 
@@ -168,4 +177,3 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * RISCVEMU: FAST RISC-V full-system emulator: https://bellard.org/riscvemu
 * Gem5
 * emul8
-* Riscy-SoC: https://github.com/AleksandarKostovic/Riscy-SoC
