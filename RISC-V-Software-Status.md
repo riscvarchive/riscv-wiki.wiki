@@ -185,17 +185,19 @@ https://groups.google.com/a/groups.riscv.org/forum/#!searchin/sw-dev/binutils/sw
 
 ## Gdb
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Maintainer(s): Andrew Burgess (Embecosm), Palmer Dabbelt (SiFive)
 * Version: HEAD
-* Upstreaming status: Patches submitted
-* Future work:
+* Upstreaming status: Bare metal support committed upstream 6 March 2018, will be in next (8.2) release.
+* Future work: Add XML target description support, non-DWARF stack unwinding, Linux application debugging
 * RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
 * Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
 * Privileged Spec: 1.9.1
 * User Spec: 2.0
 * ABI:
 * Links:
-https://sourceware.org/ml/gdb-patches/2017-03/msg00150.html
+  * https://sourceware.org/ml/gdb-patches/2018-03/msg00070.html
+  * https://sourceware.org/ml/gdb-patches/2018-03/msg00071.html
+  * https://sourceware.org/ml/gdb-patches/2018-03/msg00072.html
 
 ## OpenOCD
 
