@@ -159,6 +159,15 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * Availability: announced 2018Q1, available for preorder
 * Links: https://www.sifive.com/products/hifive-unleashed/
 
+## GAP8
+
+* Vendor: GreenWaves Technologies
+* Core: PULP / 1 + 8 RI5CY
+* ISA: RV32IMC (+ Priviledged and custom ISA extensions)
+* Availability: public since 2018Q1
+* Used for: GAPuino development board
+* Links: https://greenwaves-technologies.com/en/gap8-product/
+
 # Emulators and Simulators
 
 # TODO: Flesh out these entries
