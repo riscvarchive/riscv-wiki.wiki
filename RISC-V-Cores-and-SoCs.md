@@ -131,7 +131,7 @@ Please add to the list and fix inaccuracies.
 * License: none
 * Version:
 * Repository URL: https://github.com/AleksandarKostovic/Riscy-SoC
-* Core: RV64
+* Core: RV64I
 * Interconnects: 
 * Blocks: 
 * Links:
