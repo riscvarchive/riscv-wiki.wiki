@@ -185,4 +185,4 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * QEMU: QEMU with RISC-V (RV64G, RV32G) Emulation Support : https://github.com/riscv/riscv-qemu
 * RISCVEMU: FAST RISC-V full-system emulator: https://bellard.org/riscvemu
 * Gem5
-* emul8
+* Renode: https://renode.io
