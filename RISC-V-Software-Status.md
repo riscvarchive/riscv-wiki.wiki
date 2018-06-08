@@ -28,6 +28,22 @@ to the list and fix inaccuracies.
 * User Spec: 2.2
 * Licensing: BSD-3-Clause
 
+## FireSim
+
+* Maintainers: Sagar Karandikar, Howard Mao, Donggyu Kim, David Biancolin, Alon Amid, [Berkeley Architecture Research](https://bar.eecs.berkeley.edu)
+* Status: Fully open source, actively maintained, support on [mailing list](https://groups.google.com/forum/#!forum/firesim)
+* Website: https://fires.im
+* Upstream repository: https://github.com/firesim/firesim
+* Documentation: https://docs.fires.im
+* Privileged Spec: 1.10
+* User Spec: 2.2
+* Automated Cycle-exact FPGA-Accelerated Full-System Simulation of Rocket Chip-based systems on EC2 F1, derived from Rocket Chip RTL
+* Scalable, simulates one to thousands of nodes, with or without a cycle-accurate Ethernet network simulation
+* Includes peripherals like UART (SiFive), Block Device (ucb-bar), Ethernet NIC (ucb-bar)
+* Includes full target software stack, including RISC-V Linux version, buildroot, fedora images
+* ISCA 2018 Paper: https://sagark.org/assets/pubs/firesim-isca2018.pdf
+* Licensing: BSD
+
 ## gem5
 
 * Maintainer(s): Alec Roelke (University of Virginia)
