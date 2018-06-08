@@ -18,20 +18,6 @@ to the list and fix inaccuracies.
 
 # Simulators
 
-## Renode
-
-* Maintainer: Antmicro Ltd (http://antmicro.com)
-* Status: fully open source, with commercial support
-* Website: http://renode.io
-* Upstream repository: https://github.com/renode/renode
-* Privileged Spec: 1.10, 1.9.1
-* User Spec: 2.2
-* Support for full SoC emulation, runs unmodified software, fully deterministic execution
-* Integration with popular tools like GDB, Eclipse, Robot Framework, Wireshark etc
-* Support for multinode environments, with wired and wireless communication
-* Also supports ARM Cortex-A, ARM Cortex-M, X86 and PowerPC
-* Licensing: MIT
-
 ## DBT-RISE-RISCV
 
 * Maintainer(s): MINRES Technologies (www.minres.com)
@@ -42,30 +28,20 @@ to the list and fix inaccuracies.
 * User Spec: 2.2
 * Licensing: BSD-3-Clause
 
-## OVPsim
+## gem5
 
- * Status: freely available for non-commercial usage
- * Development: simulator, models and platforms actively being developed
- * Maintainer(s): Imperas Software (www.imperas.com)
- * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
- * Website: http://www.ovpworld.org/riscv
- * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
- * User Spec: 2.2, 2.3 (draft Feb 2018)
- * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
- * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
- * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
- * Models boot standard OS such as FreeRTOS, Linux
- * Licensing: models available under Apache 2.0 open source license
-
-## Spike
-
-* Maintainer(s): Andrew Waterman (SiFive), Yunsup Lee (SiFive)
+* Maintainer(s): Alec Roelke (University of Virginia)
 * Version: HEAD
-* Future work:
-* Upstream repository: https://github.com/riscv/riscv-isa-sim
-* Privileged Spec: 1.9.1
+* Upstreaming status: Upstream support for SE mode
+* Future work: Linux toolchain, FS mode
+* RISC-V repository:
+* Upstream repository: http://repo.gem5.org/gem5
+  https://github.com/uart/gem5-mirror (Git mirror)
+* Privileged Spec:
 * User Spec: 2.0
 * ABI:
+* Links:
+https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
 ## Imperas
 
@@ -84,6 +60,30 @@ to the list and fix inaccuracies.
  * High Speed: there a parallel simulation option called QuantumLeap to make use of the host PC parallelism to gain max simulation speed
  * Licensing: models available under Apache 2.0  open source license
 
+## jor1k
+
+* Maintainer(s): Sebastian Macke
+* Status:
+* Website: http://s-macke.github.io/jor1k/demos/riscv.html
+* Repository: https://github.com/s-macke/jor1k/
+* Privileged Spec: 1.10.0
+* User Spec: 2.0
+
+## OVPsim
+
+ * Status: freely available for non-commercial usage
+ * Development: simulator, models and platforms actively being developed
+ * Maintainer(s): Imperas Software (www.imperas.com)
+ * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
+ * Website: http://www.ovpworld.org/riscv
+ * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
+ * User Spec: 2.2, 2.3 (draft Feb 2018)
+ * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
+ * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
+ * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
+ * Models boot standard OS such as FreeRTOS, Linux
+ * Licensing: models available under Apache 2.0 open source license
+
 ## QEMU
 
 * Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear and Michael Clark (SiFive).
@@ -99,30 +99,19 @@ to the list and fix inaccuracies.
 * User Spec: 2.2
 * ABI:
 
-## gem5
+## Renode
 
-* Maintainer(s): Alec Roelke (University of Virginia)
-* Version: HEAD
-* Upstreaming status: Upstream support for SE mode
-* Future work: Linux toolchain, FS mode
-* RISC-V repository:
-* Upstream repository: http://repo.gem5.org/gem5
-  https://github.com/uart/gem5-mirror (Git mirror)
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-* Links:
-https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
-
-## Angel
-
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley)
-* Version:
-* Future work:
-* RISC-V repository: https://github.com/riscv/riscv-angel
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
+* Maintainer: Antmicro Ltd (http://antmicro.com)
+* Status: fully open source, with commercial support
+* Website: http://renode.io
+* Upstream repository: https://github.com/renode/renode
+* Privileged Spec: 1.10, 1.9.1
+* User Spec: 2.2
+* Support for full SoC emulation, runs unmodified software, fully deterministic execution
+* Integration with popular tools like GDB, Eclipse, Robot Framework, Wireshark etc
+* Support for multinode environments, with wired and wireless communication
+* Also supports ARM Cortex-A, ARM Cortex-M, X86 and PowerPC
+* Licensing: MIT
 
 ## RISCVEMU
 
@@ -133,14 +122,26 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 * User Spec: 2.1
 * ABI:
 
-## jor1k
+## Spike
 
-* Maintainer(s): Sebastian Macke
-* Status:
-* Website: http://s-macke.github.io/jor1k/demos/riscv.html
-* Repository: https://github.com/s-macke/jor1k/
-* Privileged Spec: 1.10.0
+* Maintainer(s): Andrew Waterman (SiFive), Yunsup Lee (SiFive)
+* Version: HEAD
+* Future work:
+* Upstream repository: https://github.com/riscv/riscv-isa-sim
+* Privileged Spec: 1.9.1
 * User Spec: 2.0
+* ABI:
+
+## Angel
+
+* Maintainer(s): Sagar Karandikar (University of California, Berkeley)
+* Status: No longer maintained.
+* Version:
+* Future work:
+* RISC-V repository: https://github.com/riscv/riscv-angel
+* Privileged Spec:
+* User Spec: 2.0
+* ABI:
 
 # Object toolchain
 
