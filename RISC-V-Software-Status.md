@@ -51,7 +51,7 @@ to the list and fix inaccuracies.
 * Upstreaming status: Upstream support for SE mode
 * Future work: Linux toolchain, FS mode
 * RISC-V repository:
-* Upstream repository: http://repo.gem5.org/gem5
+* Upstream repository: https://gem5.googlesource.com/public/gem5/
   https://github.com/uart/gem5-mirror (Git mirror)
 * Privileged Spec:
 * User Spec: 2.0
