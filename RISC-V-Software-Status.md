@@ -489,6 +489,19 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
     * https://content.riscv.org/wp-content/uploads/2016/07/Wed1115_Working_Towards_a_Debian_RISC-V_Port.pdf
     * https://people.debian.org/~mafm/posts/2017/20170422_debian-gnulinux-port-for-risc-v-64-bit-riscv64/
 
+## Yocto Project/OpenEmbedded ##
+
+* Maintainer(s): Khem Raj
+* Version: master
+* Status: Support console images
+* Upstreaming status: upstream
+* Future work: Graphical packages, PIE, SSP
+* RISC-V repository: https://github.com/riscv/meta-riscv
+* Upstream repository: http://git.yoctoproject.org/
+* Privileged Spec: 1.9.1
+* User Spec: 2.0
+* ABI:
+
 ## Poky ##
 
 * Maintainer(s): Martin Maas (University of California, Berkeley)
