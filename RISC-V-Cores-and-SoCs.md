@@ -14,7 +14,7 @@ Please add to the list and fix inaccuracies.
 * Repository URL: https://github.com/freechipsproject/rocket-chip, https://github.com/sifive/freedom
 * Privileged Spec: 1.11-draft
 * User Spec: 2.3-draft
-* Links:
+* Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with Rocket support (FireSim): https://fires.im, https://github.com/firesim/firesim
 
 ## ORCA
 
@@ -103,7 +103,7 @@ Please add to the list and fix inaccuracies.
 * Core: Rocket
 * Interconnects:
 * Blocks: 
-* Links:
+* Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with Rocket Chip support (FireSim): https://fires.im, https://github.com/firesim/firesim
 
 ## LowRISC
 
@@ -169,6 +169,18 @@ Include a chip if it has been fabricated and is either available for sale, avail
 * Links: https://greenwaves-technologies.com/en/gap8-product/
 
 # Emulators and Simulators
+
+## FireSim: FPGA-Accelerated Simulation Platform for Rocket Chip, BOOM, other Chisel designs
+
+* Maintainer(s): Berkeley Architecture Research
+* Design support: Cycle-exact simulation for arbitrary Chisel designs. Rocket Chip / BOOM included. Also supports software models for various I/O, including Ethernet network.
+* Platforms: Amazon EC2 F1
+* License: BSD
+* Repository URL: https://github.com/firesim/firesim
+* Links: 
+  * Website: https://fires.im
+  * Twitter: https://twitter.com/firesimproject
+  * Mailing List: https://groups.google.com/forum/#!forum/firesim
 
 # TODO: Flesh out these entries
 
