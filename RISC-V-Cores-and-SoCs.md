@@ -16,6 +16,16 @@ Please add to the list and fix inaccuracies.
 * User Spec: 2.3-draft
 * Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with Rocket support (FireSim): https://fires.im, https://github.com/firesim/firesim
 
+## Berkeley Out-of-Order Machine (BOOM)
+
+* Maintainer(s): Esperanto, UCB BAR
+* License: BSD
+* Version:
+* Repository URL: https://github.com/ucb-bar/riscv-boom
+* Privileged Spec: 1.11-draft
+* User Spec: 2.3-draft
+* Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with BOOM support (FireSim): https://fires.im, https://github.com/firesim/firesim
+
 ## ORCA
 
 * Maintainer: VectorBlox
