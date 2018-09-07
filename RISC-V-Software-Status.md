@@ -193,10 +193,10 @@ https://groups.google.com/a/groups.riscv.org/forum/#!searchin/sw-dev/binutils/sw
 * ABI:
 * Links: http://llvm.org/viewvc/llvm-project/llvm/trunk/lib/Target/RISCV/
 
-## Cretonne
+## Cranelift
 
 * Version: HEAD
-* Repository: https://github.com/stoklund/cretonne
+* Repository: https://github.com/CraneStation/cranelift
 
 # Debugging
 
