@@ -120,7 +120,7 @@ Please add to the list and fix inaccuracies.
 ## Riscy
 
 * Maintainer(s): AleksandarKostovic
-* License: none
+* License: MIT
 * Repository URL: https://github.com/AleksandarKostovic/Riscy-SoC
 * Core: RV64I
 
