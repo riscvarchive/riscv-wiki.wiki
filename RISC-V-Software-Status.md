@@ -693,6 +693,15 @@ https://github.com/jsonn/src (Git Mirror)
 * Upstream repository: http://mecrisp.sourceforge.net/
 * Architecture: RV32IM
 
+## Ada (GNAT)
+
+* Maintainer(s): AdaCore
+* Website: http://adacore.com
+* Version: GNAT Community 18, GNAT pro 19
+* Status: actively maintained, fully open source, with commercial support
+* Upstreaming status: upstream
+* Upstream repository: https://gcc.gnu.org/viewcvs/gcc/trunk/
+
 # IDEs
 
 ## GNU MCU Eclipse
