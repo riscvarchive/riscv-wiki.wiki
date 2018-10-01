@@ -642,12 +642,13 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## OpenJDK/HotSpot (Java Virtual Machine)
 
-* Maintainer(s): Michael Knyszek, Martin Maas (University of California, Berkeley)
+* Maintainer(s): Alexey Baturo, Michael Knyszek, Martin Maas
+* contact seanhalle at intensivate dot com to join the porting effort
 * Version:
-* Status:
+* Status: Interpreter near completion (Oct 1, 2018)
 * Upstreaming status:
-* Future work:
-* RISC-V repository: Not yet public
+* Future work: Modify MIPS backend code generator to emit RISC-V instructions
+* RISC-V repository: contact Sean Halle at Intensivate to be added
 * Upstream repository:
 * Privileged Spec:
 * User Spec: 2.0
