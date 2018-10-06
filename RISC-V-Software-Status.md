@@ -119,7 +119,7 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
 * Maintainer: Antmicro Ltd (http://antmicro.com)
 * Status: fully open source, with commercial support
-* Website: http://renode.io
+* Website: https://renode.io
 * Upstream repository: https://github.com/renode/renode
 * Privileged Spec: 1.10, 1.9.1
 * User Spec: 2.2
