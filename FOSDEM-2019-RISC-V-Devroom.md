@@ -21,7 +21,7 @@ Your submission must include the following information:
 
 ## Account creation
 
-If you already have a Pentabarf account, please _don't_ create a new one. If you forgot your password, please reset it. If not, follow the instructions to create an account.
+If you already have a Pentabarf account, please _don't_ create a new one. You can [reset your password](https://penta.fosdem.org/user/forgot_password) instead. If you don't have an account, please [create a new account](https://penta.fosdem.org/user/new_account/FOSDEM19).
 
 ## Important Dates
 
