@@ -21,8 +21,7 @@ select "RISC-V devroom" as the track.
 
 ## Account creation
 
-If you already have a Pentabarf account, please _don't_ create a new one.
-If you forgot your password, reset it. If not, follow the instructions to create an account.
+If you already have a Pentabarf account, please _don't_ create a new one. If you forgot your password, please reset it. If not, follow the instructions to create an account.
 
 ## Important Dates
 
