@@ -9,7 +9,7 @@ FOSDEM 2019 will take place on February 2-3, 2019 in Brussels, Belgium. There wi
 
 ## Submit a talk
 
-Visit the [Fosdem 2019 Pentabarf](https://penta.fosdem.org/submission/FOSDEM19) website (see account creation bellow)
+Visit the [Fosdem 2019 Pentabarf](https://penta.fosdem.org/submission/FOSDEM19) website (see account creation below)
 Create an "event" and click on "Show all" in the top right corner to display the full form.
 Your submission must include the following information:
 
