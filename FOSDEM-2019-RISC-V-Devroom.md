@@ -28,3 +28,7 @@ If you already have a Pentabarf account, please _don't_ create a new one. You ca
 * **Abstract submission: Sunday November 25, 2018**
 * Conference date: February 2-3, 2019 in Brussels, Belgium
 * Devroom date: Saturday February 2, 2019
+
+## More Details
+
+https://github.com/riscv/riscv-wiki/wiki/FOSDEM-2019-RISC-V-Devroom
