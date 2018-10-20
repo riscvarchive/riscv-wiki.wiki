@@ -92,6 +92,12 @@ Please add to the list and fix inaccuracies.
 * User Spec: 2.2, RV64IMAFD
 * Links: https://shaktiproject.bitbucket.io/
 
+## ReonV
+
+* License: GPL v3
+* Repository URL: https://github.com/lcbcFoo/ReonV
+* Links: https://github.com/lcbcFoo/ReonV
+
 # SoCs
 
 ## Rocket Chip
