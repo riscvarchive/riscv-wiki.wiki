@@ -132,7 +132,7 @@ Please add to the list and fix inaccuracies.
 
 ## Raven
 
-* Maintainer(s): Tim Edwards (RTimothyEdwards)
+* Maintainer(s): RTimothyEdwards, mkkassem (efabless.com)
 * License: ISC
 * Repository URL: https://github.com/efabless/picorv32-soc-raven
 * Core: PICORV32
