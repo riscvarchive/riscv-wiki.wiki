@@ -130,6 +130,13 @@ Please add to the list and fix inaccuracies.
 * Repository URL: https://github.com/AleksandarKostovic/Riscy-SoC
 * Core: RV64I
 
+## RAVEN
+
+* Maintainer(s): Tim Edwards
+* License: ISC
+* Repository URL: https://github.com/efabless/picorv32-soc-raven
+* Core: PICORV32
+
 # Chips
 
 Include a chip if it has been fabricated and is either available for sale, available for preorder, or running production workloads internally, and if it has at least one RISC-V hard core (no FPGAs, but non-"SoC" products 
