@@ -130,7 +130,7 @@ Please add to the list and fix inaccuracies.
 * Repository URL: https://github.com/AleksandarKostovic/Riscy-SoC
 * Core: RV64I
 
-## RAVEN
+## Raven
 
 * Maintainer(s): Tim Edwards (RTimothyEdwards)
 * License: ISC
