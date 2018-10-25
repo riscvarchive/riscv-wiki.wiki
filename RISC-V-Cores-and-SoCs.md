@@ -136,7 +136,7 @@ Please add to the list and fix inaccuracies.
 * License: ISC
 * Repository URL: https://github.com/efabless/picorv32-soc-raven
 * Core: PICORV32
-* Links: https://ef.link/picorv32-soc-raven
+* Links: https://ef.link/picorv32-soc-raven,
          http://ef.link/raven-soc-hackster
 
 # Chips
