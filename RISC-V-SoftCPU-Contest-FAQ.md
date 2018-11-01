@@ -56,7 +56,7 @@ Need to output messages as provided in the README for those applications.
 
 12. **Is there a discussion group for participants to discuss designs?**
 
-* Yes, you may join the public discussion group by emailing the address softcpu-discuss+subscribe@riscv.org using the email you wish to post from.
+* Yes, you may join the public discussion group by emailing the address softcpu-discuss+subscribe@riscv.org using the email you wish to post from. You can view the discussion group posts [here](https://groups.google.com/a/riscv.org/forum/#!forum/softcpu-discuss).
 * If tweeting about the design use the hashtag #RISCVcontest
 
 13. **How is performance measured?**
