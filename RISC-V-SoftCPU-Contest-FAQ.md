@@ -73,4 +73,4 @@ Need to output messages as provided in the README for those applications.
 
 16. **Do I need to be physically present at the [RISC-V Summit](https://tmt.knect365.com/risc-v-summit/) to claim my prize?**
 
-* No, you just need to submit before the deadline. Of course, you’re encouraged to come to the RISC-V Summit and be there for the announcement of winners, but we are aware that not all of the contestants can attend.
+* No, you just need to submit before the deadline. Of course, you're encouraged to come to the RISC-V Summit and be there for the announcement of the winners, but we are aware that not all of the contestants can attend.
