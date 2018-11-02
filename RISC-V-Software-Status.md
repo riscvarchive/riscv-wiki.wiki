@@ -444,11 +444,11 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 ## Zephyr
 
-* Maintainer(s): Karol Gugala (Antmicro), Peter Gielda (Antmicro), Jean-Paul Etienne
-* Version: 1.7.0
-* Status: Support for riscv32-qemu, pulpino, HiFive1
+* Maintainer(s): Karol Gugala (Antmicro), Peter Gielda (Antmicro), Nathaniel Graff (SiFive)
+* Version: 1.13.0
+* Status: Support for RV32 QEMU Emulation, Zedboard Pulpino, SiFive HiFive1, MicroSemi M2GL025 Mi-V
 * Upstreaming status: Done
-* Future work: port for Microsemi Mi-V, RISC-V Badge
+* Future work:
 * Upstream repository: https://github.com/zephyrproject-rtos/zephyr/
 * Privileged Spec: 1.9.1
 * User Spec: 2.1
