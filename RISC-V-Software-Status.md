@@ -547,14 +547,15 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 * Maintainer(s): Zoltan Herpai 
 * Version: snapshots/trunk
-* Status: Minor issues in userland, toolchain built with GCC7.3 / musl 1.18a6
-* Upstreaming status: Out of tree
-* Future work: -
-* RISC-V repository: https://github.com/wigyori/openwrt/tree/riscv
+* Status: Target and patches sit on top of trunk, builds with glibc. 99% of non-core (openwrt/packages) packages are built and availabe for download.
+* Upstreaming status: Out of tree until 4.19 is integrated into trunk
+* Future work: musl 1.21 integration
+* RISC-V repository: https://git.openwrt.org/?p=openwrt/staging/wigyori.git;a=shortlog;h=refs/heads/kitchensink-201810
 * Upstream repository: -
 * Privileged Spec: 
 * User Spec: 2.0
 * ABI:
+* Links: http://openwrt.uid0.hu (binary repository)
 
 ## Busybox
 
