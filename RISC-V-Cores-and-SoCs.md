@@ -4,13 +4,6 @@ This document captures the status of various cores and SoCs that endeavor to imp
 
 Please add to the list and fix inaccuracies.
 
-# Cores
-
-| Core     | set | size | replacement | speculative |
-| ------   | --- | ---- | ----------- | ----------- |
-| Rocket | yes | yes | yes | full branch sp support |
-
-
 ## Rocket
 
 * Maintainer(s): SiFive, UCB BAR
