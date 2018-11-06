@@ -6,6 +6,11 @@ Please add to the list and fix inaccuracies.
 
 # Cores
 
+| Core     | set | size | replacement | speculative |
+| ------   | --- | ---- | ----------- | ----------- |
+| Rocket | yes | yes | yes | full branch sp support |
+
+
 ## Rocket
 
 * Maintainer(s): SiFive, UCB BAR
@@ -14,6 +19,7 @@ Please add to the list and fix inaccuracies.
 * Privileged Spec: 1.11-draft
 * User Spec: 2.3-draft
 * Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with Rocket support (FireSim): https://fires.im, https://github.com/firesim/firesim
+
 
 ## Berkeley Out-of-Order Machine (BOOM)
 
