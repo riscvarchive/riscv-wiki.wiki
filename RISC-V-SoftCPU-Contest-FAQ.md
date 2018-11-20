@@ -94,3 +94,4 @@ Need to output messages as provided in the README for those applications.
 21. **Should my design expose UART pins?**
 
 * Yes, we need to be able to verify if it works on real hardware so it has to provide, at minimum, the TX pin.
+* Please specify the UART configuration (e.g. baud rate) in the README.
