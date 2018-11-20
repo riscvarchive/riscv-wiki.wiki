@@ -35,7 +35,7 @@ Need to output messages as provided in the README for those applications.
 
 8. **What must I include in my GitHub repository?**
 
-* The Soft CPU's HDL code
+* The soft CPU's HDL code
 * Constraint and other FPGA-related files necessary to produce a binary bitstream for the respective hardware
 * A README with a complete list of instructions and prerequisites, as well as Makefiles or other scripts, needed to produce the bitstream. The README should also include instructions how to simulate the design in Verilator.
 * A binary version of the bitstream which can be fully and identically reproduced using the files and instructions mentioned above
@@ -74,3 +74,23 @@ Need to output messages as provided in the README for those applications.
 16. **Do I need to be physically present at the [RISC-V Summit](https://tmt.knect365.com/risc-v-summit/) to claim my prize?**
 
 * No, you just need to submit before the deadline. Of course, you're encouraged to come to the RISC-V Summit and be there for the announcement of the winners, but we are aware that not all of the contestants can attend.
+
+17. **How do I submit an entry?**
+
+* Send it via e-mail to softcpu-contest@riscv.org or submit via the https://riscv-softcpu-contest.org website. Mandatory data include name, surname, email and GitHub repository link.
+
+18. **Can I submit more than one entry?**
+
+* Yes. Please however provide each entry in a separate repository. If you want, shared code can be provided via a git submodule.
+
+19. **Can one entry provide more than one soft CPU?**
+
+* No. Please do not put more than one soft CPU in one repository/entry. If you wish to submit more soft CPUs, please submit them as separate entries in separate repos with clear instructions as how to reproduce the particular entry.
+
+20. **Do I really need to include a README?**
+
+* Most definitely. Judges will need information on how to reproduce your work. The more info you provide the better (within reason). Please provide information on versions of tools used, the platform you were developing on (Linux, Mac, Windows), Makefiles and any other info that’s needed to reproduce your design, otherwise it will be hard to verify. We might contact you on the email you provide and ask for more data if we feel that some info is missing or unclear. If your entry targets both Lattice and Microsemi platforms, please provide separate instructions for each of those. The README should also clarify which bitstream should be programmed to what device.
+
+21. **Should my design expose UART pins?**
+
+* Yes, we need to be able to verify if it works on real hardware so it has to provide, at minimum, the TX pin.
