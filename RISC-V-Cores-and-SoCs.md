@@ -4,98 +4,20 @@ This document captures the status of various cores and SoCs that endeavor to imp
 
 Please add to the list and fix inaccuracies.
 
-## Rocket
-
-* Maintainer(s): SiFive, UCB BAR
-* License: BSD
-* Repository URL: https://github.com/freechipsproject/rocket-chip, https://github.com/sifive/freedom
-* Privileged Spec: 1.11-draft
-* User Spec: 2.3-draft
-* Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with Rocket support (FireSim): https://fires.im, https://github.com/firesim/firesim
-
-
-## Berkeley Out-of-Order Machine (BOOM)
-
-* Maintainer(s): Esperanto, UCB BAR
-* License: BSD
-* Repository URL: https://github.com/ucb-bar/riscv-boom
-* Privileged Spec: 1.11-draft
-* User Spec: 2.3-draft
-* Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with BOOM support (FireSim): https://fires.im, https://github.com/firesim/firesim
-
-## ORCA
-
-* Maintainer: VectorBlox
-* License: 3-clause BSD license
-* Repository URL: https://github.com/vectorblox/orca
-* User Spec: RV32IM
-
-## PULPino
-
-* Maintainers: ETH Zurich and and Università di Bologna
-* License: SOLDERPAD HARDWARE LICENSE version 0.51 (similar to Apache 2.0)
-* Repository URL: https://github.com/pulp-platform/pulpino
-* Links: http://www.pulp-platform.org
-
-## OPenV/mriscv
-
-* Maintainers: OnChipUIS
-* License: MIT
-* Repository URL: https://github.com/onchipuis/mriscv
-* Links: https://github.com/onchipuis
-* User Spec: RV32I(?)
-
-## VexRiscv
-
-* Maintainers: SpinalHDL
-* License: MIT
-* Repository URL: https://github.com/SpinalHDL/VexRiscv
-* Links: https://github.com/SpinalHDL/VexRiscv
-* User Spec: RV32I[M][C]
-
-## Roa Logic RV12
-
-* Maintainer(s): Roa Logic
-* License: [Non-Commercial License](https://roalogic.com/wp-content/licenses/Non-Commercial_License_Agreement.html)
-* Repository URL: https://github.com/roalogic/RV12
-* Privileged Spec: 1.9.1
-* User Spec: 2.1
-* Links: https://roalogic.com
-
-## SCR1
-
-* Maintainer(s): Syntacore
-* License: [Solderpad Hardware License, Version 0.51](http://solderpad.org/licenses/SHL-0.51/)
-* Repository URL: https://github.com/syntacore/scr1
-* SDK URL: https://github.com/syntacore/scr1-sdk
-* Privileged Spec: 1.10
-* User Spec: 2.2, RV32I/E[MC]
-* Links: http://syntacore.com
-
-## Hummingbird E200
-
-* Maintainer(s): Bob Hu
-* License: [Apache License 2.0](http://www.apache.org/licenses/)
-* Repository URL: https://github.com/SI-RISCV/e200_opensource
-* SDK URL: https://github.com/SI-RISCV/e200_opensource/tree/master/sirv-e-sdk
-* Privileged Spec: 1.10
-* User Spec: 2.2, RV32IMAC
-
-## Shakti
-
-* Maintainer (s): IIT Madras
-* License: BSD
-* Version: 1.0
-* Repository URL: https://bitbucket.org/casl/shakti_public, https://bitbucket.org/casl/c-class
-* Privileged Spec: 1.10
-* User Spec: 2.2, RV64IMAFD
-* Links: https://shaktiproject.bitbucket.io/
-
-## ReonV
-
-* License: GPL v3
-* Repository URL: https://github.com/lcbcFoo/ReonV
-* Links: https://github.com/lcbcFoo/ReonV
+Name | Links | Priv. spec | User spec | License | Maintainers
+---- | ----- | ---------- | --------- | ------- | -----------
+rocket | [GitHub](https://github.com/freechipsproject/rocket-chip) | 1.11-draft | 2.3-draft | BSD | SiFive, UCB Bar
+freedom | [GitHub](https://github.com/sifive/freedom) | 1.11-draft | 2.3-draft | BSD | SiFive
+Berkeley Out-of-Order Machine (BOOM) | [GitHub](https://github.com/ucb-bar/riscv-boom) | 1.11-draft | 2.3-draft | BSD | Esperanto, UCB Bar
+ORCA | [GitHub](https://github.com/vectorblox/orca) |  | RV32IM | BSD | VectorBlox
+PULPino | [Website](http://www.pulp-platform.org),[GitHub](https://github.com/pulp-platform/pulpino) |  |  | Solderpad Hardware License v. 0.51 | ETH Zurich, Università di Bologna
+OPenV/mriscv | [GitHub](https://github.com/onchipuis/mriscv) |  | RV32I(?) | MIT | OnChipUIS
+VexRiscv | [GitHub](https://github.com/SpinalHDL/VexRiscv) |  | RV32I[M][C] | MIT | SpinalHDL
+Roa Logic RV12 | [GitHub](https://github.com/roalogic/RV12) | 1.9.1 | 2.1 | Non-Commercial License | Roa Logic
+SCR1 | [GitHub]( https://github.com/syntacore/scr1) | 1.10 | 2.2, RV32I/E[MC] | Solderpad Hardware License v. 0.51 | Syntacore
+Hummingbird E200 | [GitHub](https://github.com/SI-RISCV/e200_opensource) | 1.10 | 2.2, RV32IMAC | Apache 2.0 | Bob Hu
+Shakti | [Website](https://shaktiproject.bitbucket.io/),[GitHub](https://bitbucket.org/casl/shakti_public) | 1.10 | 2.2, RV64IMAFD | BSD | IIT Madras
+ReonV | [GitHub](https://github.com/lcbcFoo/ReonV) |  |  | GPL v3 |
 
 # SoCs
 
