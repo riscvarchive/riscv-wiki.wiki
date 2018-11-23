@@ -18,6 +18,24 @@ to the list and fix inaccuracies.
 
 # Simulators
 
+## riscvOVPsim - A Complete, Fully Functional, Configurable RISC-V Simulator
+
+* Maintainer(s): Imperas Software, Ltd., using OVP Open Standard APIs (www.imperas.com)
+* Version: 01 Nov 2018 Version: 20181101.0
+* Upstream repository: https://github.com/riscv/riscv-ovpsim
+* Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
+* User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
+* Model license: Apache 2.0
+* The riscvOVPsim simulator implements the full and complete functionality of the RISC-V Foundation's public User and Privilege specifications.
+* Developed to assist RISC-V adopters to become compliant to the RISC-V specifications. The latest RISC-V compliance test suite and framework can be downloaded from https://www.github.com/riscv/riscv-compliance.
+* riscvOVPsim includes an industrial quality model and simulator of RISC-V processors for use for compliance and test development. It has been developed for personal, academic, or commercial use, and the model is provided as open source under the Apache 2.0 license. The simulator is provided under the under Open Virtual Platforms (OVP) Fixed Platform Kits license that enables download and usage. riscvOVPsim and Imperas RISC-V support is actively maintained and enhanced.
+* Runtime configurable settings for all RISC-V specification options makes it very easy to compare run time results with any RTL implementations.
+* Full commercial features including variant selection, comprehensive trace, GDB/Eclipse graphical source code debug, semihosting, and RISC-V foundation signature dump facility for compliance testing.
+* The simulator is command line configurable to enable/disable all current optional and processor specific options.
+* The simulator is developed, licensed and maintained by Imperas Software and it is fully compliant to the OVP open standard APIs.
+* User Guide available: https://github.com/riscv/riscv-ovpsim/blob/master/doc/riscvOVPsim_User_Guide.pdf
+* Model source available: https://github.com/riscv/riscv-ovpsim/tree/master/source
+
 ## DBT-RISE-RISCV
 
 * Maintainer(s): MINRES Technologies (www.minres.com)
