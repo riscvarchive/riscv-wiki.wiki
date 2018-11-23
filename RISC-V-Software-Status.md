@@ -74,6 +74,9 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
  * Multicore debugger available for SMP and AMP heterogeneous multi-core and many-core systems
  * Models boot standard OS such as FreeRTOS, Linux
  * High Speed: there a parallel simulation option called QuantumLeap to make use of the host PC parallelism to gain max simulation speed
+ * Imperas also has over 100 models of all ARM (upto ARMv8): Cortex-A, Cortex-R and Cortex-M processors as well as many extendable platform kits of ARM reference designs that run many popular operating systems such as Linux, SMP Linaro Linux, FreeRTOS, ... http://www.ovpworld.org/variants
+ * Imperas also has models of most other public ISAs and CPUs from various vendors including Andes, ARM, MIPS, Renesas, Power, Synopsys ARC, Xilinx MicroBlaze, Intel Altera Nios II, Microchi Microsemi, SiFive. http://www.ovpworld.org/groups
+ * The Imperas simulators use the OVPworld models and there are over 200 behavioural models of peripheral components such as ethernet, usb, can, uart, dma, etc...  http://www.ovpworld.org/peripherals and many example reference platforms http://www.ovpworld.org/platforms
  * Licensing: models available under Apache 2.0  open source license
 
 ## jor1k
