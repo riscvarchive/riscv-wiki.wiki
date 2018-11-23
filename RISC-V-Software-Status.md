@@ -18,7 +18,7 @@ to the list and fix inaccuracies.
 
 # Simulators
 
-## riscvOVPsim - A Complete, Fully Functional, Configurable RISC-V Simulator
+## riscvOVPsim - A FREE, Complete, Fully Functional, Configurable RISC-V Simulator
 
 * Maintainer(s): Imperas Software, Ltd., using OVP Open Standard APIs (www.imperas.com)
 * Version: 01 Nov 2018 Version: 20181101.0
