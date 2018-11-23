@@ -98,9 +98,12 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
  * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
  * User Spec: 2.2, 2.3 (draft Feb 2018)
  * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
- * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
+ * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, A25, AX25, Microsemi MiV_RV32IMA
  * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
  * Models boot standard OS such as FreeRTOS, Linux
+ * OVP also has over 100 models of all ARM (upto ARMv8): Cortex-A, Cortex-R and Cortex-M processors as well as many extendable platform kits of ARM reference designs that run many popular operating systems such as Linux, SMP Linaro Linux, FreeRTOS, ... http://www.ovpworld.org/variants
+ * OVP also has models of most other public ISAs and CPUs from various vendors including Andes, ARM, MIPS, Renesas, Power, Synopsys ARC, Xilinx MicroBlaze, Intel Altera Nios II, Microchi Microsemi, SiFive. http://www.ovpworld.org/groups
+ * The OVP simulators use the OVPworld models and there are over 200 behavioural models of peripheral components such as ethernet, usb, can, uart, dma, etc...  http://www.ovpworld.org/peripherals and many example reference platforms http://www.ovpworld.org/platforms
  * Licensing: models available under Apache 2.0 open source license
 
 ## QEMU
