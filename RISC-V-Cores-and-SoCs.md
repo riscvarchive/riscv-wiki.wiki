@@ -21,44 +21,13 @@ ReonV | [GitHub](https://github.com/lcbcFoo/ReonV) |  |  | GPL v3 |
 
 # SoCs
 
-## Rocket Chip
-
-* Maintainer(s): SiFive, UCB BAR
-* License: BSD
-* Repository URL: https://github.com/freechipsproject/rocket-chip
-* Core: Rocket
-* Links: FPGA-Accelerated Simulation Platform on Cloud FPGAs with Rocket Chip support (FireSim): https://fires.im, https://github.com/firesim/firesim
-
-## LowRISC
-
-* Maintainer(s): LowRISC CIC
-* License: BSD
-* Repository URL: https://github.com/lowRISC/lowrisc-chip
-* Core: RV32IM
-
-## Briey
-
-* Maintainer(s): SpinalHDL
-* License: MIT License
-* Repository URL: https://github.com/SpinalHDL/VexRiscv#briey-soc
-* Core: VexRiscv
-* Interconnects: AXI4 / APB3
-
-## Riscy
-
-* Maintainer(s): AleksandarKostovic
-* License: MIT
-* Repository URL: https://github.com/AleksandarKostovic/Riscy-SoC
-* Core: RV64I
-
-## Raven
-
-* Maintainer(s): RTimothyEdwards, mkkassem (efabless.com)
-* License: ISC
-* Repository URL: https://github.com/efabless/picorv32-soc-raven
-* Core: PICORV32
-* Links: https://ef.link/picorv32-soc-raven,
-         http://ef.link/raven-soc-hackster
+Name | Links | Core | License | Maintainers
+---- | ----- | ---- | ------- | -----------
+Rocket Chip | [GitHub](https://github.com/freechipsproject/rocket-chip),[Simulator](https://fires.im) | Rocket | BSD | SiFive, UCB BAR
+LowRISC | [GitHub](https://github.com/lowRISC/lowrisc-chip) | RV32IM | BSD | LowRISC CIC
+Briey | [GitHub](https://github.com/SpinalHDL/VexRiscv#briey-soc) | VexRiscv | MIT | SpinalHDL
+Riscy | [GitHub](https://github.com/AleksandarKostovic/Riscy-SoC) | RV64I | MIT | AleksandarKostovic
+Raven | [GitHub](https://github.com/efabless/picorv32-soc-raven) | PICORV32 | ISC | RTimothyEdwards, mkkassem (efabless.com)
 
 # Chips
 
