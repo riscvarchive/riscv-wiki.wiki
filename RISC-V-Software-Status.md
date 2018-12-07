@@ -25,6 +25,7 @@ to the list and fix inaccuracies.
 * Upstream repository: https://github.com/riscv/riscv-ovpsim
 * Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
 * User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
+* Compliance status: passes all 12 RISC-V Foundation Compliance Test Suites (6-Dec-2018)
 * Model license: Apache 2.0
 * The riscvOVPsim simulator implements the full and complete functionality of the RISC-V Foundation's public User and Privilege specifications.
 * Developed to assist RISC-V adopters to become compliant to the RISC-V specifications. The latest RISC-V compliance test suite and framework can be downloaded from https://www.github.com/riscv/riscv-compliance.
@@ -81,8 +82,9 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
  * Status: commercially supported solution
  * Website: http://www.imperas.com/riscv
- * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
- * User Spec: 2.2, 2.3 (draft Feb 2018)
+ * Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
+ * User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
+ * Compliance status: passes all 12 RISC-V Foundation Compliance Test Suites (6-Dec-2018)
  * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
  * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
  * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
@@ -113,8 +115,9 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
  * Maintainer(s): Imperas Software (www.imperas.com)
  * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
  * Website: http://www.ovpworld.org/riscv
- * Privileged Spec: 1.10, 1.11 (draft Feb 2018, excluding Hypervisors as still not a stable spec)
- * User Spec: 2.2, 2.3 (draft Feb 2018)
+ * Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
+ * User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
+ * Compliance status: passes all 12 RISC-V Foundation Compliance Test Suites (6-Dec-2018)
  * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
  * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, A25, AX25, Microsemi MiV_RV32IMA
  * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
