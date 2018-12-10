@@ -190,7 +190,7 @@ https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
 
 ## Binutils
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive)
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive), Jim Wilson (SiFive)
 * Version: 2.28
 * Upstreaming status: Upstream, RISC-V support available starting in 2.28
 * Future work:
@@ -279,7 +279,7 @@ A binary distribution of OpenOCD with support for RISC-V.
 
 ## GCC
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive), Kito Cheng (Andes)
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive), Jim Wilson (SiFive)
 * Version: 7.1
 * Upstreaming status: Upstream as of 7.1 release
 * Future work:
@@ -317,7 +317,7 @@ A binary distribution of the RISC-V toolchain, intended for bare-metal embedded 
 
 ## Glibc ##
 
-* Maintainer(s):
+* Maintainer(s): Palmer Dabbelt (SiFive), Andrew Waterman (SiFive), DJ Delorie (Red Hat), Darius Rad (Bluespec)
 * Version: 2.27
 * Status: Upstream, RISC-V support available starting in 2.27
 * Future work:
