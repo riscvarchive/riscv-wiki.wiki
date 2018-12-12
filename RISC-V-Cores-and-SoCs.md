@@ -1,41 +1,54 @@
-# RISC-V Cores and SoC Overview
+# OpenRisc or1200 
+[or1200 implementation](https://github.com/openrisc/or1200)
+### Setup 
+Use verilator to convert verilog into c/c++ codes
+Modify or1200 configuration and write a glue code to run or1200 top module (including  CPU and cache) for multiple cycles.
+### Testing cache-based side channel using load instruction
+* For example, `lw rb, offset(ra)`.
+* Symbolize offset, ra, rb, and an initial cache tag array. Specifically, I marked offset as secret, register ra and rb as others, and how many cache tags per cache set at the end of execution differ from that at initial state as observable run symbolic execution.
+### 
+* For memory block A and B, they have same cache states 
+1. when A and B are neighbors (i.e., int(A/(4*32)) == int(B/(4*32))) due to data burst. (e.g., LWZ instruction will continuously read 4 words instead of 1 word from memory into the cache)
+2. when A and B are mapped into the same set (i.e. the same line when using direct cache) 
+* Otherwise, they differ from each other.
 
-This document captures the status of various cores and SoCs that endeavor to implement the RISC-V specification. Note that none of these cores/SoCs have passed the in-development RISC-V compliance suite.
+### Symbolic Execution
+#### run with S2E: 
+* Complete in around 5 hours but generated more than 30000 path states where each represents one value of offset. (S2e will concretize the variable if it represents an address.)
 
-Please add to the list and fix inaccuracies.
+#### run with klee 
+##### Optimizations 
+1. Klee's memory model does not scale well with a large-sized class. Write a script to automatically reduce object size in order to avoid the unnecessary cost in solving big constraints. (e.g., class A{ B b; C c} is rewritten as class A{B * b; C* c;}) 
+2. Parallel computing. Exploring more than one path states at the same time.
 
-Name | Links | Priv. spec | User spec | License | Maintainers
----- | ----- | ---------- | --------- | ------- | -----------
-rocket | [GitHub](https://github.com/freechipsproject/rocket-chip) | 1.11-draft | 2.3-draft | BSD | SiFive, UCB Bar
-freedom | [GitHub](https://github.com/sifive/freedom) | 1.11-draft | 2.3-draft | BSD | SiFive
-Berkeley Out-of-Order Machine (BOOM) | [GitHub](https://github.com/ucb-bar/riscv-boom) | 1.11-draft | 2.3-draft | BSD | Esperanto, UCB Bar
-ORCA | [GitHub](https://github.com/vectorblox/orca) |  | RV32IM | BSD | VectorBlox
-PULPino | [Website](http://www.pulp-platform.org),[GitHub](https://github.com/pulp-platform/pulpino) |  |  | Solderpad Hardware License v. 0.51 | ETH Zurich, Università di Bologna
-OPenV/mriscv | [GitHub](https://github.com/onchipuis/mriscv) |  | RV32I(?) | MIT | OnChipUIS
-VexRiscv | [GitHub](https://github.com/SpinalHDL/VexRiscv) |  | RV32I[M][C] | MIT | SpinalHDL
-Roa Logic RV12 | [GitHub](https://github.com/roalogic/RV12) | 1.9.1 | 2.1 | Non-Commercial License | Roa Logic
-SCR1 | [GitHub]( https://github.com/syntacore/scr1) | 1.10 | 2.2, RV32I/E[MC] | Solderpad Hardware License v. 0.51 | Syntacore
-Hummingbird E200 | [GitHub](https://github.com/SI-RISCV/e200_opensource) | 1.10 | 2.2, RV32IMAC | Apache 2.0 | Bob Hu
-Shakti | [Website](https://shaktiproject.bitbucket.io/),[GitHub](https://bitbucket.org/casl/shakti_public) | 1.10 | 2.2, RV64IMAFD | BSD | IIT Madras
-ReonV | [GitHub](https://github.com/lcbcFoo/ReonV) |  |  | GPL v3 |
+##### Performance
 
-# SoCs
+|Optimizations|Time|Memory|
+|---- | ----- | ---------- | 
+|--|more tan 3 days| around 60 GB|
+|Optimization 1+ BFS|10 hours| 1GB|
+|Optimization 1 + Optimization 2 (8task)|1 hours||
 
-Name | Links | Core | License | Maintainers
----- | ----- | ---- | ------- | -----------
-Rocket Chip | [GitHub](https://github.com/freechipsproject/rocket-chip),[Simulator](https://fires.im) | Rocket | BSD | SiFive, UCB BAR
-LowRISC | [GitHub](https://github.com/lowRISC/lowrisc-chip) | RV32IM | BSD | LowRISC CIC
-Briey | [GitHub](https://github.com/SpinalHDL/VexRiscv#briey-soc) | VexRiscv | MIT | SpinalHDL
-Riscy | [GitHub](https://github.com/AleksandarKostovic/Riscy-SoC) | RV64I | MIT | AleksandarKostovic
-Raven | [GitHub](https://github.com/efabless/picorv32-soc-raven) | PICORV32 | ISC | RTimothyEdwards, mkkassem (efabless.com)
+* Without Optimizations: solving slow and cannot get one state completed even after running it for 3 days. Use more than 60GB memory
+* With Optimization 1 + single task (BFS): complete one state in 8 hours with less than 1G memory. Complete all paths in around 12 hours.
+* With Optimization 1 + Optimization 2 (8 tasks): complete all states (84+28+7+7+6+1+6+4= 143) in 1 hours
 
-# Chips
+### Issues
+* Openrisc or1200 implementation only supports direct cache. 
+* Speculative execution is not fully supported.
+Thus, I switched to RISCV-V's rocket chip, which provides support different cache architectures and complete speculative execution.
 
-Include a chip if it has been fabricated and is either available for sale, available for preorder, or running production workloads internally, and if it has at least one RISC-V hard core (no FPGAs, but non-"SoC" products 
- with controller cores are allowed).
+# RISC-V (Rocket Chip)
+### Setup the RISC-V environment and emulate execution of a customized program
+### Study the Rocket Chip Implementation
+[rocket chip implementation](https://github.com/freechipsproject/rocket-chip)
+### Symbolic execution
+#### Current progress
+* Run emulator by manually replace concrete value with symbolic value for a specific instruction. 
+* Using S2E to verify D-Cache based side channel and I-cache based side channel with a 1-bit secret.
 
-Name | Vendor | Core | ISA | Devkit | Availibility | Links
----- | ------ | ---- | --- | ------ | ------------ | -----
-FE310-G000 | SiFive | E31 | RV32IMAC | HiFive1 Arduino board | public since 2016Q4 | [Datasheet](https://static.dev.sifive.com/FE310-G000.pdf)
-Freedom U540 | SiFive | U54 (4 cores), E51 (1 management core) | RV64GC (application cores), RV64IMAC (management core) | HiFive Unleashed development board | announced 2018Q1, available for preorder | [Product page](https://www.sifive.com/products/hifive-unleashed/)
-GAP8 | GreenWaves Technologies | PULP / 1 + 8 RI5CY | RV32IMC (+ Priviledged and custom ISA extensions) | GAPuino development board | public since 2018Q1 | [Product page](https://greenwaves-technologies.com/en/gap8-product/)
+#### Issues
+* S2E cannot generate meaningful expression as it concretizes too much when encountering symbolic address
+* Managed to use klee for symbolic execution but the performance is bad, as the emulator use large memory and threads, which is not well supported by klee. Thus, I am working on modifying the emulator (do not need to modify chip implementation) for a more friendly symbolic execution.
+
+
