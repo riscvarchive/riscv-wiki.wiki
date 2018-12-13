@@ -18,6 +18,7 @@ SCR1 | [GitHub]( https://github.com/syntacore/scr1) | 1.10 | 2.2, RV32I/E[MC] | 
 Hummingbird E200 | [GitHub](https://github.com/SI-RISCV/e200_opensource) | 1.10 | 2.2, RV32IMAC | Apache 2.0 | Bob Hu
 Shakti | [Website](https://shaktiproject.bitbucket.io/),[GitHub](https://bitbucket.org/casl/shakti_public) | 1.10 | 2.2, RV64IMAFD | BSD | IIT Madras
 ReonV | [GitHub](https://github.com/lcbcFoo/ReonV) |  |  | GPL v3 |
+PicoRV32 | [GitHub](https://github.com/cliffordwolf/picorv32) | | RV32I/E[MC] | ISC | Clifford Wolf
 
 # SoCs
 
@@ -27,7 +28,9 @@ Rocket Chip | [GitHub](https://github.com/freechipsproject/rocket-chip),[Simulat
 LowRISC | [GitHub](https://github.com/lowRISC/lowrisc-chip) | RV32IM | BSD | LowRISC CIC
 Briey | [GitHub](https://github.com/SpinalHDL/VexRiscv#briey-soc) | VexRiscv | MIT | SpinalHDL
 Riscy | [GitHub](https://github.com/AleksandarKostovic/Riscy-SoC) | RV64I | MIT | AleksandarKostovic
-Raven | [GitHub](https://github.com/efabless/picorv32-soc-raven) | PICORV32 | ISC | RTimothyEdwards, mkkassem (efabless.com)
+Raven | [GitHub](https://github.com/efabless/picorv32-soc-raven) | PicoRV32 | ISC | RTimothyEdwards, mkkassem (efabless.com)
+PicoSoC | [GitHub](https://github.com/cliffordwolf/picorv32/tree/master/picosoc) | PicoRV32 | ISC | Clifford Wolf
+Icicle | [GitHub](https://github.com/grahamedgecombe/icicle) | RV32I | ISC | Graham Edgecombe
 
 # Chips
 
