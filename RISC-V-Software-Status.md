@@ -516,6 +516,20 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
     * https://content.riscv.org/wp-content/uploads/2016/07/Wed1115_Working_Towards_a_Debian_RISC-V_Port.pdf
     * https://people.debian.org/~mafm/posts/2017/20170422_debian-gnulinux-port-for-risc-v-64-bit-riscv64/
 
+## openSUSE ##
+
+* Maintainer(s): Andreas Schwab (SUSE)
+* Version: Tumbleweed
+* Status:
+* Upstreaming status: 
+* Future work:
+* RISC-V repository:
+* Upstream repository: https://build.opensuse.org/project/show/openSUSE:Factory:RISCV
+* Privileged Spec:
+* User Spec: 2.2
+* ABI:
+* Links: https://en.opensuse.org/openSUSE:RISC-V
+
 ## Yocto Project/OpenEmbedded ##
 
 * Maintainer(s): Khem Raj
