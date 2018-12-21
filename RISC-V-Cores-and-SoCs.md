@@ -22,6 +22,7 @@ Hummingbird E200 | [GitHub](https://github.com/SI-RISCV/e200_opensource) | 1.10 
 Shakti | [Website](https://shaktiproject.bitbucket.io/),[GitHub](https://bitbucket.org/casl/shakti_public) | 1.10 | 2.2, RV64IMAFD | BSD | IIT Madras
 ReonV | [GitHub](https://github.com/lcbcFoo/ReonV) |  |  | GPL v3 |
 PicoRV32 | [GitHub](https://github.com/cliffordwolf/picorv32) | | RV32I/E[MC] | ISC | Clifford Wolf
+MR1 | [GitHub](https://github.com/tomverbeure/mr1) | | RV32I | Unlicense | Tom Verbeure
 
 # SoCs
 
