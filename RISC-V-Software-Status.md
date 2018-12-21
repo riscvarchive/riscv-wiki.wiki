@@ -755,6 +755,14 @@ https://github.com/jsonn/src (Git Mirror)
 * Upstreaming status: upstream
 * Upstream repository: https://gcc.gnu.org/viewcvs/gcc/trunk/
 
+## Rust
+
+* Maintainer(s): Rust Project
+* Website: https://www.rust-lang.org/
+* Version: 1.30.0
+* Upstreaming status: upstream
+* Upstream repository: https://github.com/rust-lang/rust/
+
 # IDEs
 
 ## GNU MCU Eclipse
@@ -772,4 +780,3 @@ An open source project that includes a family of Eclipse plug-ins and tools for 
 * V8
 * Node.js
 * Dart
-* Rust
