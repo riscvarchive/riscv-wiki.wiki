@@ -18,173 +18,19 @@ to the list and fix inaccuracies.
 
 # Simulators
 
-## riscvOVPsim - A FREE, Complete, Fully Functional, Configurable RISC-V Simulator
-
-* Maintainer(s): Imperas Software, Ltd., using OVP Open Standard APIs (www.imperas.com)
-* Version: 01 Nov 2018 Version: 20181101.0
-* Upstream repository: https://github.com/riscv/riscv-ovpsim
-* Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
-* User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
-* Compliance status: passes all 12 RISC-V Foundation Compliance Test Suites (6-Dec-2018)
-* Model license: Apache 2.0
-* The riscvOVPsim simulator implements the full and complete functionality of the RISC-V Foundation's public User and Privilege specifications.
-* Developed to assist RISC-V adopters to become compliant to the RISC-V specifications. The latest RISC-V compliance test suite and framework can be downloaded from https://www.github.com/riscv/riscv-compliance.
-* riscvOVPsim includes an industrial quality model and simulator of RISC-V processors for use for compliance and test development. It has been developed for personal, academic, or commercial use, and the model is provided as open source under the Apache 2.0 license. The simulator is provided under the under Open Virtual Platforms (OVP) Fixed Platform Kits license that enables download and usage. riscvOVPsim and Imperas RISC-V support is actively maintained and enhanced.
-* Runtime configurable settings for all RISC-V specification options makes it very easy to compare run time results with any RTL implementations.
-* Full commercial features including variant selection, comprehensive trace, GDB/Eclipse graphical source code debug, semihosting, and RISC-V foundation signature dump facility for compliance testing.
-* The simulator is command line configurable to enable/disable all current optional and processor specific options.
-* The simulator is developed, licensed and maintained by Imperas Software and it is fully compliant to the OVP open standard APIs.
-* User Guide available: https://github.com/riscv/riscv-ovpsim/blob/master/doc/riscvOVPsim_User_Guide.pdf
-* Model source available: https://github.com/riscv/riscv-ovpsim/tree/master/source
-
-## DBT-RISE-RISCV
-
-* Maintainer(s): MINRES Technologies (www.minres.com)
-* Version: HEAD
-* Future work: cycle estimation, code coverage collection, full support of rv64 and base ISA extensions
-* Upstream repository: https://github.com/Minres/DBT-RISE-RISCV
-* Privileged Spec: 1.10
-* User Spec: 2.2
-* Licensing: BSD-3-Clause
-
-## FireSim
-
-* Maintainers: Sagar Karandikar, Howard Mao, Donggyu Kim, David Biancolin, Alon Amid, [Berkeley Architecture Research](https://bar.eecs.berkeley.edu)
-* Status: Fully open source, actively maintained, support on [mailing list](https://groups.google.com/forum/#!forum/firesim)
-* Website: https://fires.im
-* Upstream repository: https://github.com/firesim/firesim
-* Documentation: https://docs.fires.im
-* Privileged Spec: 1.10
-* User Spec: 2.2
-* Automated Cycle-exact FPGA-Accelerated Full-System Simulation of Rocket Chip-based systems on EC2 F1, derived from Rocket Chip RTL
-* Scalable, simulates one to thousands of nodes, with or without a cycle-accurate Ethernet network simulation
-* Includes peripherals like UART (SiFive), Block Device (ucb-bar), Ethernet NIC (ucb-bar)
-* Includes full target software stack, including RISC-V Linux version, buildroot, fedora images
-* ISCA 2018 Paper: https://sagark.org/assets/pubs/firesim-isca2018.pdf
-* Licensing: BSD
-
-## gem5
-
-* Maintainer(s): Alec Roelke (University of Virginia)
-* Version: HEAD
-* Upstreaming status: Upstream support for SE mode
-* Future work: Linux toolchain, FS mode
-* RISC-V repository:
-* Upstream repository: https://gem5.googlesource.com/public/gem5/
-  https://github.com/uart/gem5-mirror (Git mirror)
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
-* Links:
-https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI
-
-## Imperas
-
- * Status: commercially supported solution
- * Website: http://www.imperas.com/riscv
- * Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
- * User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
- * Compliance status: passes all 12 RISC-V Foundation Compliance Test Suites (6-Dec-2018)
- * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
- * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, Microsemi MiV_RV32IMA
- * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
- * Technology: JIT Code Morphing simulator running 1,000 MIPS speed with over 170 CPU models of all ISAs including 10+ RISC-V processor models
- * RISC-V ISS Product: very fast simulation of any RISC-V core with semihosting and GDB/Eclipse debug
- * RISC-V system emulator with library of over 200 components of Ethernet, USB, CAN, UARTs, and many other peripherals. Standard platforms available or develop your own virtual platforms
- * Multicore debugger available for SMP and AMP heterogeneous multi-core and many-core systems
- * Models boot standard OS such as FreeRTOS, Linux
- * High Speed: there a parallel simulation option called QuantumLeap to make use of the host PC parallelism to gain max simulation speed
- * Imperas also has over 100 models of all ARM (upto ARMv8): Cortex-A, Cortex-R and Cortex-M processors as well as many extendable platform kits of ARM reference designs that run many popular operating systems such as Linux, SMP Linaro Linux, FreeRTOS, ... http://www.ovpworld.org/variants
- * Imperas also has models of most other public ISAs and CPUs from various vendors including Andes, ARM, MIPS, Renesas, Power, Synopsys ARC, Xilinx MicroBlaze, Intel Altera Nios II, Microchip Microsemi, SiFive. http://www.ovpworld.org/groups
- * The Imperas simulators use the OVPworld models and there are over 200 behavioural models of peripheral components such as ethernet, usb, can, uart, dma, etc...  http://www.ovpworld.org/peripherals and many example reference platforms http://www.ovpworld.org/platforms
- * Licensing: models available under Apache 2.0  open source license
-
-## jor1k
-
-* Maintainer(s): Sebastian Macke
-* Status:
-* Website: http://s-macke.github.io/jor1k/demos/riscv.html
-* Repository: https://github.com/s-macke/jor1k/
-* Privileged Spec: 1.10.0
-* User Spec: 2.0
-
-## OVPsim
-
- * Status: freely available for non-commercial usage
- * Development: simulator, models and platforms actively being developed
- * Maintainer(s): Imperas Software (www.imperas.com)
- * Version: latest released listed on  https://en.wikipedia.org/wiki/OVPsim
- * Website: http://www.ovpworld.org/riscv
- * Privileged Spec: Privilege 1.10, 1.11a (April 2018 draft)[not hypervisors as currently in flux]
- * User Spec: RISCV.org User 2.2, 2.3a (April 2018 draft)
- * Compliance status: passes all 12 RISC-V Foundation Compliance Test Suites (6-Dec-2018)
- * Processor ISA subsets available: RV32I, RV32IM, RV32IMC. RV32IMA, RV32IMAC, RV32IMAFD, RV32G, RV32GC, RV32GN, RV32E, RV32EC, RV64I, RV64IM, RV64IMC, RV64IMA, RV64IMAC, RV64G, RV64IMAFD, RV64GC, RV64GCN
- * Cores modeled: SiFive E31, E51, U54; Andes: N25, NX25, A25, AX25, Microsemi MiV_RV32IMA
- * SoC, Modules, Platforms (under development): Microsemi: SmartFusion2, PolarFire, RTG4, IGLOO2, SiFive: U54-MC
- * Models boot standard OS such as FreeRTOS, Linux
- * OVP also has over 100 models of all ARM (upto ARMv8): Cortex-A, Cortex-R and Cortex-M processors as well as many extendable platform kits of ARM reference designs that run many popular operating systems such as Linux, SMP Linaro Linux, FreeRTOS, ... http://www.ovpworld.org/variants
- * OVP also has models of most other public ISAs and CPUs from various vendors including Andes, ARM, MIPS, Renesas, Power, Synopsys ARC, Xilinx MicroBlaze, Intel Altera Nios II, Microchip Microsemi, SiFive. http://www.ovpworld.org/groups
- * The OVP simulators use the OVPworld models and there are over 200 behavioural models of peripheral components such as ethernet, usb, can, uart, dma, etc...  http://www.ovpworld.org/peripherals and many example reference platforms http://www.ovpworld.org/platforms
- * Licensing: models available under Apache 2.0 open source license
-
-## QEMU
-
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear and Michael Clark (SiFive).
-* Version: 2.12.0
-* Upstreaming status: upstream
-* Future work:
- * Runtime changes to `misa` to model instruction set subsets.
- * SPI, GPIO support for SiFive E series.
- * Cadence Ethernet for SiFive U series.
-* RISC-V repository: https://github.com/riscv/riscv-qemu
-* Upstream repository: http://git.qemu.org/qemu.git
-* Privileged Spec: 1.9.1, 1.10
-* User Spec: 2.2
-* ABI:
-
-## Renode
-
-* Maintainer: Antmicro Ltd (http://antmicro.com)
-* Status: fully open source, with commercial support
-* Website: https://renode.io
-* Upstream repository: https://github.com/renode/renode
-* Privileged Spec: 1.10, 1.9.1
-* User Spec: 2.2
-* Support for full SoC emulation, runs unmodified software, fully deterministic execution
-* Integration with popular tools like GDB, Eclipse, Robot Framework, Wireshark etc
-* Support for multinode environments, with wired and wireless communication
-* Also supports ARM Cortex-A, ARM Cortex-M, X86 and PowerPC
-* Licensing: MIT
-
-## RISCVEMU
-
-* Maintainer(s): Fabrice Bellard
-* Version:
-* Website: http://bellard.org/riscvemu/
-* Privileged Spec: 1.9.1
-* User Spec: 2.1
-* ABI:
-
-## Spike
-
-* Maintainer(s): Andrew Waterman (SiFive), Yunsup Lee (SiFive)
-* Version: HEAD
-* Future work:
-* Upstream repository: https://github.com/riscv/riscv-isa-sim
-* Privileged Spec: 1.9.1
-* User Spec: 2.0
-* ABI:
-
-## Angel
-
-* Maintainer(s): Sagar Karandikar (University of California, Berkeley)
-* Status: No longer maintained.
-* Version:
-* Future work:
-* RISC-V repository: https://github.com/riscv/riscv-angel
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
+Name | Links | License | Maintainers
+---- | ----- | ------- | -----------
+DBT-RISE-RISCV | [github](https://github.com/Minres/DBT-RISE-RISCV) | BSD-3-Clause | [MINRES Technologies](www.minres.com)
+FireSim | [website](https://fires.im), [mailing list](https://groups.google.com/forum/#!forum/firesim), [github](https://github.com/firesim/firesim), [ISCA 2018 Paper](https://sagark.org/assets/pubs/firesim-isca2018.pdf) | BSD | Sagar Karandikar, Howard Mao, Donggyu Kim, David Biancolin, Alon Amid, [Berkeley Architecture Research](https://bar.eecs.berkeley.edu)
+gem5 | [SW-dev thread](https://groups.google.com/a/groups.riscv.org/forum/#!topic/sw-dev/se0TVeaA_JI), [repository](https://gem5.googlesource.com/public/gem5/) | BSD-style | Alec Roelke (University of Virginia)
+Imperas | [website](http://www.imperas.com/riscv) | Proprietary, models available under Apache 2.0 | [Imperas](http://www.imperas.com/)
+riscvOVPsim | [github](https://github.com/riscv/riscv-ovpsim) | [license](https://github.com/riscv/riscv-ovpsim/blob/master/LICENSE.pdf) | [Imperas](http://www.imperas.com/)
+OVPSim | [website](http://www.ovpworld.org/riscv) | Free for non commercial use, models available under Apache 2.0 | [Imperas](http://www.imperas.com/)
+jor1k | [website](http://s-macke.github.io/jor1k/demos/riscv.html), [github](https://github.com/s-macke/jor1k/) | BSD 2-Clause | Sebastian Macke
+QEMU | [upstream](http://git.qemu.org/qemu.git), [RISC-V Github](https://github.com/riscv/riscv-qemu) | GPL | Sagar Karandikar (University of California, Berkeley), Bastian Koppelmann (University of Paderborn), Alex Suykov, Stefan O'Rear and Michael Clark (SiFive)
+Renode | [website](https://renode.io), [github](https://github.com/renode/renode) | MIT | [Antmicro](https://antmicro.com)
+TinyEMU | [webiste](http://bellard.org/riscvemu/) | MIT | Fabrice Bellard
+Spike | [github](ithub.com/riscv/riscv-angel) | BSD 3-clause | Andrew Waterman & Yunsup Lee (SiFive)
 
 # Object toolchain
 
