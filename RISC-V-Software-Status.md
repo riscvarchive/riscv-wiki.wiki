@@ -121,6 +121,20 @@ A binary distribution of OpenOCD with support for RISC-V.
  * Multi-Core debug available in Eclipse to debug SMP and AMP heterogeneous multi-core systems including all processor instances and peripheral behavioral components
  * Links: http://www.imperas.com/msdk-advanced-multicore-software-development-kit#Debug
 
+## TCF Debugger
+
+* Maintainer(s): Sanimir Agovic
+* Website: https://projects.eclipse.org/projects/tools.cdt.tcf
+* Version: HEAD
+* Upstreaming status: Linux native debugging support commit
+* Future work: 
+  * Bare metal debugging based on RISC-V External Debug Support 
+  * FPU support for native Linux debugging
+* Upstream repository: https://github.com/eclipse/tcf.agent
+* User Spec: 2.2
+* Links:
+  * https://git.eclipse.org/r/#/c/134914/
+
 # C compilers and libraries
 
 ## GCC
