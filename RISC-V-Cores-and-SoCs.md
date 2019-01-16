@@ -23,6 +23,7 @@ Shakti | [Website](https://shaktiproject.bitbucket.io/),[GitHub](https://bitbuck
 ReonV | [GitHub](https://github.com/lcbcFoo/ReonV) |  |  | GPL v3 |
 PicoRV32 | [GitHub](https://github.com/cliffordwolf/picorv32) | | RV32I/E[MC] | ISC | Clifford Wolf
 MR1 | [GitHub](https://github.com/tomverbeure/mr1) | | RV32I | Unlicense | Tom Verbeure
+SERV | [GitHub](https://github.com/olofk/serv) | | RV32I | ISC | Olof Kindgren
 
 # SoCs
 
