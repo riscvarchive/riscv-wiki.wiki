@@ -44,7 +44,7 @@ Icicle | [GitHub](https://github.com/grahamedgecombe/icicle) | RV32I | ISC | Gra
 Include a chip if it has been fabricated and is either available for sale, available for preorder, or running production workloads internally, and if it has at least one RISC-V hard core (no FPGAs, but non-"SoC" products 
  with controller cores are allowed).
 
-Name | Vendor | Core | ISA | Devkit | Availibility | Links
+Name | Vendor | Core | ISA | Devkit | Availability | Links
 ---- | ------ | ---- | --- | ------ | ------------ | -----
 FE310-G000 | SiFive | E31 | RV32IMAC | HiFive1 Arduino board | public since 2016Q4 | [Datasheet](https://static.dev.sifive.com/FE310-G000.pdf)
 Freedom U540 | SiFive | U54 (4 cores), E51 (1 management core) | RV64GC (application cores), RV64IMAC (management core) | HiFive Unleashed development board | announced 2018Q1, available for preorder | [Product page](https://www.sifive.com/products/hifive-unleashed/)
