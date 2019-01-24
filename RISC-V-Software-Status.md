@@ -77,8 +77,8 @@ https://groups.google.com/a/groups.riscv.org/forum/#!searchin/sw-dev/binutils/sw
 
 * Maintainer(s): Andrew Burgess (Embecosm), Palmer Dabbelt (SiFive)
 * Version: HEAD
-* Upstreaming status: Bare metal support committed upstream 6 March 2018, will be in next (8.2) release.
-* Future work: Add XML target description support, non-DWARF stack unwinding, Linux application debugging
+* Upstreaming status: Bare metal support committed upstream 6 March 2018, was in 8.2 release.  XML target description support, non DWARF stack unwinding, basic Linux application support, and basic BSD application support will be in the next (8.3) release.
+* Future work: Linux GDBServer support.
 * RISC-V repository: https://github.com/riscv/riscv-binutils-gdb
 * Upstream repository: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
 * Privileged Spec: 1.9.1
