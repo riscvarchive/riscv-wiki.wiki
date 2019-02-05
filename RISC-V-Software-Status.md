@@ -464,8 +464,10 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 ## Buildroot
 
 * Maintainer(s): Mark Corbin (Embecosm)
-* Version: master branch as of Sept 25, 2018
-* Status: Basic RISC-V 64-bit support for QEMU virtual target
+* Version:
+  * master branch as of Sept 25, 2018 (64 bit)
+  * master branch as of Jan 10, 2019 (32 bit)
+* Status: Basic RISC-V 32-bit and 64-bit support for QEMU virtual target
 * Upstreaming status: upstream
 * Future work: -
 * Upstream repository: https://git.busybox.net/buildroot/
