@@ -561,9 +561,15 @@ https://github.com/jsonn/src (Git Mirror)
 
 ## Free Pascal
 
-* Maintainer(s): Laksen
-* RISC-V repository: https://svn.freepascal.org/cgi-bin/viewvc.cgi/branches/laksen/riscv/trunk/
-* Upstream repositry: https://svn.freepascal.org/cgi-bin/viewvc.cgi/trunk/
+* Maintainer(s): Jeppe Johansen and others
+* Version: trunk
+* Status: supports most constructs of RV64IMAFDC but lacks hard float calling convention support
+* Upstreaming status: integrated in trunk september 2018
+* Future work: ABI work, optimizations, bug fixes, and full RV32 support
+* Upstream repository: https://svn.freepascal.org/cgi-bin/viewvc.cgi/trunk/
+* Privileged Spec: 1.9.1
+* User Spec: 2.2
+* ABI: Integer calling convention only
 
 ## Nim
 
