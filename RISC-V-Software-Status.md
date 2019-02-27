@@ -141,7 +141,7 @@ A binary distribution of OpenOCD with support for RISC-V.
 
 ## GCC
 
-* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive), Jim Wilson (SiFive)
+* Maintainer(s): Andrew Waterman (SiFive), Palmer Dabbelt (SiFive), Jim Wilson (SiFive), Kito Cheng (Andes)
 * Version: 7.1
 * Upstreaming status: Upstream as of 7.1 release
 * Future work:
