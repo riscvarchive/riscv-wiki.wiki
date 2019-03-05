@@ -306,16 +306,16 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 ## FreeRTOS
 
-* Maintainer(s):
-* Version:
-* Status:
-* Upstreaming status:
+* Maintainer(s): AWS
+* Version: 10.2.0
+* Status: See https://www.freertos.org/Using-FreeRTOS-on-RISC-V.html#RISC_V_QUICK_START 
+* Upstreaming status: Done
 * Future work:
-* RISC-V repository:
-* Upstream repository:
+* Upstream repository: https://www.sourceforge.net/projects/freertos/  
 * Privileged Spec:
 * User Spec: 2.0
 * ABI:
+* Link(s): https://www.freertos.org/Using-FreeRTOS-on-RISC-V.html 
 
 ## Apache Mynewt
 
