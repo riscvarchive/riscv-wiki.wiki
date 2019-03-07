@@ -464,7 +464,7 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 
 * Maintainer(s): nee-san
 * Version: master
-* Status:
+* Status: works 64-bit version only in QEMU. 32-bit has problems with Michael Forney's risc-v musl
 * Upstreaming status: 
 * Future work:
 * RISC-V repository:
