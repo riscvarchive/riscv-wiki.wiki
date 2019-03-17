@@ -1,5 +1,7 @@
 # RISC-V Cores and SoC Overview
 
+**NOTE: this is now obsolete, see https://github.com/riscv/riscv-cores-list for the new list**
+
 This document captures the status of various cores and SoCs that endeavor to implement the RISC-V specification. Note that none of these cores/SoCs have passed the in-development RISC-V compliance suite.
 
 Please add to the list and fix inaccuracies.
