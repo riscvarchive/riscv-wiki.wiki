@@ -392,6 +392,19 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 * ABI:
 * Links: https://en.opensuse.org/openSUSE:RISC-V
 
+## OpenMandriva ##
+* Maintainer(s): Bernhard "Bero" Rosenkränzer (bero at lindev dot ch)
+* Version: cooker (AKA master)
+* Status: Core packages built, RISC-V added to build server for all new packages. Currently building with gcc and ld.bfd (where OpenMandriva on other architectures defaults to clang and ld.gold). Package set not yet complete.
+* Upstreaming status: upstream
+* Future work: Toolchain changes, port remaining packages
+* RISC-V repository: no separate repository, all merged into upstream
+* Upstream repository: https://github.com/OpenMandrivaAssociation
+* Privileged Spec: 2.0
+* User Spec: 2.0
+* ABI: lp64d, building with -march=rv64imafdc (ports to other subarches may happen in the future)
+* Links: http://openmandriva.org/ http://abf-downloads.openmandriva.org/cooker/repository/riscv64/
+
 ## Yocto Project/OpenEmbedded ##
 
 * Maintainer(s): Khem Raj
