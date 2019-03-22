@@ -170,12 +170,7 @@ A binary distribution of the RISC-V toolchain, intended for bare-metal embedded 
 * Maintainer(s): Prashanth Mundkur (SRI)
 * Version: 3.1
 * Upstreaming status: RISC-V support is upstream as of 3.1
-* Future work:
-* RISC-V repository: https://github.com/pmundkur/CompCert/blob/riscv-2.6-alpha/
 * Upstream repository: https://github.com/AbsInt/CompCert.git
-* Privileged Spec:
-* User Spec: 2.0
-* ABI:
 
 ## Glibc ##
 
