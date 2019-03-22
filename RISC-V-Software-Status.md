@@ -167,7 +167,7 @@ A binary distribution of the RISC-V toolchain, intended for bare-metal embedded 
 
 ## CompCert
 
-* Maintainer(s): Prashanth Mundkur (SRI)
+* Maintainer(s): Xavier Leroy
 * Version: 3.1
 * Upstreaming status: RISC-V support is upstream as of 3.1
 * Upstream repository: https://github.com/AbsInt/CompCert.git
