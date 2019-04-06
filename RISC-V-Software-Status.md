@@ -555,6 +555,19 @@ https://github.com/jsonn/src (Git Mirror)
 * User Spec: 2.0
 * ABI:
 
+## Maxine VM (Java Virtual Machine)
+
+* Maintainer(s): Maxine team
+* Version: 2.7.0 (?)
+* Status:
+* Upstreaming status: upstream (?)
+* Future work:
+* RISC-V repository:
+* Upstream repository: https://github.com/beehive-lab/Maxine-VM
+* Privileged Spec:
+* User Spec:
+* ABI:
+
 ## Jikes RVM (Java Virtual Machine)
 
 * Maintainer(s): Martin Maas (University of California, Berkeley)
