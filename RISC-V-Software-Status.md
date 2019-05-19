@@ -258,6 +258,17 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 * User Spec: 2.0
 * ABI:
 
+## OpenSBI
+* Maintainer(s): Anup Patel
+* Version: 0.3
+* Status: 
+* Upstreaming status:
+* Future work:
+* Upstream repository: https://github.com/riscv/opensbi
+* Privileged Spec: 1.9.1
+* User Spec:
+* ABI:
+
 # Kernels
 
 ## Linux Kernel ##
