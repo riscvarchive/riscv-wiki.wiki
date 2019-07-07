@@ -300,17 +300,13 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 ## RTEMS
 
 * Maintainer(s): Hesham Almatary
-* Version: 4.12
-* Status: Works for RV32 and RV64, on Spike.
-* Upstreaming status: Done.
-* Future work: SMP, optimization and more BSP (HW boards, IO, etc) support.
-* RISC-V repository:
+* Version: 5
+* Status: Merged upstream. Tier-1 RTEMS Target that runs on both simulators (Spike, QEMU, etc) and hardware with SMP, POSIX and Tests support.
 * Upstream repository: https://git.rtems.org/rtems/
-* Privileged Spec: 1.10
-* User Spec: 2.1
+* Privileged Spec:
+* User Spec:
 * ABI:
-* Links: http://heshamelmatary.blogspot.com.au/2017/10/risc-v-rtems-port-is-upstream.html
-
+* Links: https://docs.rtems.org/branches/master/user/bsps/bsps-riscv.html#riscv
 
 ## FreeRTOS
 
