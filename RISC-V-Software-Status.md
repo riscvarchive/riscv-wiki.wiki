@@ -321,6 +321,19 @@ https://riscv.org/wp-content/uploads/2016/01/Tues1415-RISC-V-and-UEFI.pdf
 * ABI:
 * Link(s): https://www.freertos.org/Using-FreeRTOS-on-RISC-V.html 
 
+## NuttX
+
+* Maintainer(s): 
+* Version: 7.27
+* Status: http://nuttx.org/Documentation/NuttX.html#riscv
+* Upstreaming status: Done
+* Future work:
+* Upstream repository: https://bitbucket.org/nuttx/nuttx/src/master/
+* Privileged Spec:
+* User Spec: 
+* ABI:
+* Link(s): http://nuttx.org/Documentation/NuttX.html#riscv
+
 ## Apache Mynewt
 
 * Maintainer(s): James Pace, Runtime
