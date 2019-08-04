@@ -13,6 +13,7 @@ to the list and fix inaccuracies.
 * [Compilers and runtimes for other languages](#compilers-and-runtimes-for-other-languages)
 * [Forth kernels](#forth-kernels)
 * [IDEs](#ides)
+* [Security](#security)
 
 **We would like to enlist community help for the software ports in the [Help Wanted](#help-wanted) section.**
 
@@ -701,6 +702,13 @@ An open source project that includes a family of Eclipse plug-ins and tools for 
 * Web: https://gnu-mcu-eclipse.github.io
 * Repositories: https://github.com/gnu-mcu-eclipse
 * Binary distribution: https://github.com/gnu-mcu-eclipse/org.eclipse.epp.packages/releases/
+
+# Security
+
+Name | Links | License | Maintainers
+---- | ----- | ------- | -----------
+Hex Five Security | [SDK](https://github.com/hex-five/multizone-sdk) |	Proprietary	| [Hex Five Security Inc.](www.hex-five.com)
+
 
 # Help Wanted
 
